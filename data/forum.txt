@@ -1,2 +1,2 @@
-# Строка 1: ссылка на форум (GitHub Discussions или канал-форум в Discord)
-# Строка 2: описание
+https://discord.gg/kqCRTa2WR
+Дискорд сервер Fenzzi
