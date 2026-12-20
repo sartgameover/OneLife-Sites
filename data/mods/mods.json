@@ -1,0 +1,11 @@
+[
+  {
+    "name": "Create",
+    "description": "Механические системы и автоматизация.",
+    "version": "1.21.1",
+    "category": "Create",
+    "icon": "assets/mods/create.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create",
+    "modrinth": "https://modrinth.com/mod/create"
+  }
+]

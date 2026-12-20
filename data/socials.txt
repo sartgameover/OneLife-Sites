@@ -1,0 +1,7 @@
+# Соцсети. Формат: Название = ссылка
+# Иконка берётся из assets/socials/Название.png, например assets/socials/TikTok.png
+# Названия: Discord, Telegram, TikTok, YouTube (или любые свои)
+Discord = 
+Telegram = 
+TikTok = 
+YouTube = 
