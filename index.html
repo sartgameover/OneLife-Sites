@@ -468,9 +468,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:600;color:var(--c-text);letter
 .steps-list{counter-reset:s;list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
 .steps-list li{counter-increment:s;display:flex;gap:.9rem;padding:.85rem 1rem;background:var(--c-card);border:1px solid var(--line);border-radius:12px}
 .steps-list li::before{content:counter(s);flex:none;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--c-surface);color:var(--c-btn);display:grid;place-items:center;font:600 .85rem var(--f-body)}
-.punch{all:unset;cursor:pointer;display:block;text-align:center;user-select:none}.punch img{width:100%;max-width:300px;height:auto;display:block;margin:auto;pointer-events:none}
-.punch.hit img{animation:hit .28s ease}.punch small{display:block;margin-top:.4rem;color:var(--c-muted);font-size:.85rem}
-@keyframes hit{0%{transform:none}30%{transform:translateX(-14px) rotate(-5deg) scale(.96);filter:brightness(1.5) sepia(1) hue-rotate(300deg)}65%{transform:translateX(8px) rotate(3deg)}100%{transform:none}}
+.punch{display:block;text-align:center}.punch img{width:100%;max-width:300px;height:auto;display:block;margin:auto;pointer-events:none}
 .socials{display:flex;flex-wrap:wrap;gap:.6rem}.socials a{display:inline-flex;align-items:center;gap:.5rem;padding:.55rem 1rem;border:1px solid var(--line);border-radius:999px;color:var(--c-text);text-decoration:none;background:var(--c-card)}.socials a:hover{background:var(--c-surface)}.socials img{width:20px;height:20px;object-fit:contain}
 .rules-list{max-width:760px;padding-left:1.4rem;display:grid;gap:.7rem;line-height:1.6}
 .frame{width:100%;height:min(75vh,720px);border:1px solid var(--line);border-radius:var(--radius);background:var(--c-card)}
@@ -487,6 +485,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:600;color:var(--c-text);letter
 .entry__frame{border:3px solid #6b4423;box-shadow:2px 2px 0 rgba(74,51,32,.35)}
 .book__nav{background:none;border:0;box-shadow:none;color:#6b4423;font:400 1.05rem "Marck Script",cursive;padding:.3rem .5rem}.book__nav:hover:not(:disabled){background:none;color:#a0522d;text-decoration:underline}
 .book-closed{filter:none}
+.site-header.is-scrolled{background:rgba(21,19,28,.94);box-shadow:none}
 .book__spread{border-radius:10px}
 .page-head h1{font-size:clamp(1.6rem,3.5vw,2.4rem)!important}
 .site-footer{background:var(--c-card);border-top:1px solid var(--line)}.footer__rule{display:none}.footer__tags span{background:var(--c-surface);color:var(--c-text);border:0}
@@ -511,7 +510,7 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:600;color:var(--c-text);letter
     </section>
     <section class="section"><div class="container"><header class="section__head"><h2 class="section__title">Новости</h2></header><div class="cards" id="homeNews"></div><p><a href="#news">Все новости</a></p></div></section>
     <section class="section" id="connect"><div class="container"><header class="section__head"><h2 class="section__title">Как подключиться</h2><p class="section__lead">Сервер приватный и работает через Radmin VPN. Публичного адреса нет.</p></header>
-      <div class="split"><ol class="steps-list" id="radmin"></ol><button class="punch" id="punch" type="button" aria-label="Ударить персонажа"><img src="assets/gifs/character.gif" alt="" data-fallback="gif"><small id="punchCount">Ударь меня</small></button></div></div></section>
+      <div class="split"><ol class="steps-list" id="radmin"></ol><div class="punch"><img src="assets/gifs/character.gif" alt="" data-fallback="gif"></div></div></div></section>
     <section class="section"><div class="container"><header class="section__head"><h2 class="section__title">Главные правила</h2></header><ol class="rules-list" id="homeRules"></ol><p><a href="#rules">Все правила</a></p></div></section>
     <section class="section"><div class="container"><header class="section__head"><h2 class="section__title">Мы в сети</h2></header><div class="socials" data-socials></div></div></section>
   </main>
@@ -1607,8 +1606,6 @@ Promise.all(['news','courts','rules','radmin','socials','contacts','vote','map',
   const f=lines(fo);
   $('forumBox').innerHTML=f.length&&safe(f[0])?`<p style="color:var(--c-muted)">${esc(f.slice(1).join(' ')||'Обсуждения, предложения и жалобы.')}</p><a class="btn" href="${esc(f[0])}" target="_blank" rel="noopener noreferrer">Перейти на форум</a>`:empty('Укажите ссылку на форум в data/forum.txt (GitHub Discussions или канал-форум в Discord).');
 });
-let n=0;const p=$('punch');
-p.addEventListener('click',()=>{n++;$('punchCount').textContent='Ударов: '+n;p.classList.remove('hit');void p.offsetWidth;p.classList.add('hit');});
 })();
 </script>
 </body>
