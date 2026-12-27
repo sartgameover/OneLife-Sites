@@ -15,5 +15,15 @@
 .btn--cf,.btn--mr{display:inline-flex;align-items:center;gap:6px;border:0}
 .btn.btn--cf{background:linear-gradient(120deg,#111 20%,#f16436);color:#fff}
 .btn.btn--mr{background:linear-gradient(120deg,#1bd96a,#f4fff8);color:#08301a}
-.btn--cf img,.btn--mr img{width:18px;height:18px}.btn--cf img{filter:brightness(0) invert(1)}.btn--mr img{filter:brightness(0)}
+.btn--cf img,.btn--mr img{width:18px;height:18px}.btn--mr img{filter:brightness(0)}
 body.rolling{user-select:none;cursor:grabbing}
+/* Minecraft для латиницы, кириллица — пиксельный Pixelify Sans */
+h1,h2,.nav a,.btn,.mp b,#info{font-family:"MC","SiteHeading",monospace!important}
+:root:root{--c-bg:#141529;--c-card:#20223c;--c-surface:#363a66;--c-btn:#d9738f;--c-gold:#f0a6b8;--c-amber:#ffd39a;--c-text:#f4efff;--c-muted:#f4efffb3;--line:#b9a7ff33;--glow:0 0 28px #b9a7ff33}
+body{background:linear-gradient(180deg,#141529,#1d1a38 50%,#14202f) fixed}
+.feed{max-width:1280px;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:start;padding-inline:12px}
+.shot img{aspect-ratio:16/10;object-fit:cover}
+@media(max-width:1100px){.feed{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){.feed{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){.feed{grid-template-columns:1fr}}
+.mp select{background:#363a66;color:#fff;border:0;border-radius:8px;padding:8px}
