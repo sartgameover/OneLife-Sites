@@ -1,9 +1,9 @@
 {
   "files": [
     "assets/factions/.gitkeep",
-    "assets/fonts/body-bold.ttf",
     "assets/fonts/body.ttf",
     "assets/fonts/heading.ttf",
+    "assets/fonts/minecraft.ttf",
     "assets/fonts/script.ttf",
     "assets/gifs/.gitkeep",
     "assets/gifs/character.gif",
@@ -14,6 +14,7 @@
     "assets/icons/modrinth.svg",
     "assets/logo/.gitkeep",
     "assets/logo/server-icon.png",
+    "assets/map/XaeroPlusDrawing.db",
     "assets/map/layers/example.svg",
     "assets/map/map.json",
     "assets/mods/.gitkeep",
