@@ -1,11 +1,9 @@
+@font-face{font-family:"SiteHeading";font-weight:600;src:url("../assets/fonts/heading.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"SiteBody";font-weight:400;src:url("../assets/fonts/body.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"SiteBody";font-weight:700;src:url("../assets/fonts/body-bold.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"SiteScript";font-weight:400;src:url("../assets/fonts/script.ttf") format("truetype");font-display:swap}
 
 /* ===== OneLife — базовые стили, переменные палитры и шрифтов ===== */
-@font-face{font-family:"Manrope";src:url("../assets/fonts/Manrope.woff2") format("woff2");font-display:swap}
-@font-face{font-family:"Oswald";src:url("../assets/fonts/Oswald.woff2") format("woff2");font-display:swap}
-@font-face{font-family:"Rajdhani";src:url("../assets/fonts/Rajdhani.woff2") format("woff2");font-display:swap}
-@font-face{font-family:"Press Start 2P";src:url("../assets/fonts/PressStart2P.woff2") format("woff2");font-display:swap}
-@font-face{font-family:"Minecraftia";src:url("../assets/fonts/Minecraftia.woff2") format("woff2"),url("../assets/fonts/Minecraftia.ttf") format("truetype");font-display:swap}
-
 :root{
   /* Палитра (меняйте только здесь) */
   --c-bg:#300204;       /* основной фон */
@@ -20,10 +18,10 @@
   --glow:0 0 30px rgba(227,159,32,.28);
   --shadow:0 14px 40px rgba(0,0,0,.45);
 
-  --f-head:"Oswald","Bebas Neue",Impact,"Haettenschweiler",sans-serif;
-  --f-body:"Manrope","Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --f-tech:"Rajdhani","Oswald",system-ui,sans-serif;
-  --f-pixel:"Minecraftia","Press Start 2P",ui-monospace,monospace;
+  --f-head:"SiteHeading","Bebas Neue",Impact,"Haettenschweiler",sans-serif;
+  --f-body:"SiteBody","Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-tech:"SiteBody","SiteHeading",system-ui,sans-serif;
+  --f-pixel:"SiteScript","Press Start 2P",ui-monospace,monospace;
 
   --header-h:72px;
   --maxw:1240px;
@@ -413,18 +411,9 @@ html.js .reveal.is-visible{opacity:1;transform:none}
 /* ===== Разделы одностраничного сайта ===== */
 [data-view][hidden]{display:none!important}
 [data-view]{animation:page-in .45s ease both}
-  @font-face{font-family:"Onest";font-weight:400;src:url(../assets/fonts/Onest-cyrillic-400.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
-@font-face{font-family:"Onest";font-weight:400;src:url(../assets/fonts/Onest-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap}
-@font-face{font-family:"Onest";font-weight:600;src:url(../assets/fonts/Onest-cyrillic-600.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
-@font-face{font-family:"Onest";font-weight:600;src:url(../assets/fonts/Onest-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap}
-@font-face{font-family:"Unbounded";font-weight:600;src:url(../assets/fonts/Unbounded-cyrillic-600.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
-@font-face{font-family:"Unbounded";font-weight:600;src:url(../assets/fonts/Unbounded-latin-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap}
-@font-face{font-family:"Marck Script";font-weight:400;src:url(../assets/fonts/Marck-cyrillic-400.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
-@font-face{font-family:"Marck Script";font-weight:400;src:url(../assets/fonts/Marck-latin-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap}
-
-/* ===== OneLife v2: спокойная тёмная тема, без градиентов ===== */
+  /* ===== OneLife v2: спокойная тёмная тема, без градиентов ===== */
 :root{--c-bg:#15131c;--c-card:#201d29;--c-surface:#2a2635;--c-btn:#e6a3bb;--c-gold:#f0b8cc;--c-amber:#e6a3bb;--c-text:#ece8f0;--c-muted:#a59fb1;--line:rgba(255,255,255,.09);--glow:none;--shadow:none;--c-leaf:#8fc9a0;
---f-head:"Unbounded","Onest",system-ui,sans-serif;--f-body:"Onest",system-ui,-apple-system,"Segoe UI",sans-serif;--f-tech:"Onest",system-ui,sans-serif;--f-pixel:"Marck Script","Onest",cursive;--radius:14px;--header-h:64px}
+--f-head:"SiteHeading","SiteBody",system-ui,sans-serif;--f-body:"SiteBody",system-ui,-apple-system,"Segoe UI",sans-serif;--f-tech:"SiteBody",system-ui,sans-serif;--f-pixel:"SiteScript","SiteBody",cursive;--radius:14px;--header-h:64px}
 body::before{background:var(--c-bg)}
 h1,h2,h3,h4{font-family:var(--f-head);font-weight:600;color:var(--c-text);letter-spacing:0;text-transform:none}
 .btn{background:var(--c-btn);color:#1d1522;border-radius:999px;box-shadow:none;text-transform:none;letter-spacing:0;font:600 .95rem var(--f-body);padding:.75rem 1.5rem}
@@ -467,14 +456,14 @@ h1,h2,h3,h4{font-family:var(--f-head);font-weight:600;color:var(--c-text);letter
 .page-head{padding-top:calc(var(--header-h) + 2rem)}.view-pad{padding-top:calc(var(--header-h) + 2rem);padding-bottom:3rem}
 /* альбом: страницы как на образце */
 .book{background:none;border:0;box-shadow:none;padding:0}
-.book__spread{background:url(../assets/book/book.png) center/100% 100% no-repeat;image-rendering:pixelated;padding:2.6% 2.4%;aspect-ratio:1.5/1}
+
 .page,.leaf__front,.leaf__back,.page--left,.page--right,.book-open.is-single .page--right{background:none}
 .page::before,.page::after,.leaf__face::before,.page--left::after,.page--right::after{display:none}
 .leaf__face{box-shadow:none;background:#fdf6e6!important}.page--left .entry,.leaf__back .entry{padding-right:3%}
-.entry__title,.entry__date,.entry__desc,.entry__num,.page__empty{color:#4a3320;font-family:"Marck Script","Onest",cursive}
+.entry__title,.entry__date,.entry__desc,.entry__num,.page__empty{color:#4a3320;font-family:"SiteScript","SiteBody",cursive}
 .entry__title{font-size:clamp(1.05rem,2.2vw,1.6rem)}.entry__date{font-size:clamp(.8rem,1.4vw,1rem)}.entry__desc{font-size:clamp(.9rem,1.5vw,1.1rem)}
 .entry__frame{border:3px solid #6b4423;box-shadow:2px 2px 0 rgba(74,51,32,.35)}
-.book__nav{background:none;border:0;box-shadow:none;color:#6b4423;font:400 1.05rem "Marck Script",cursive;padding:.3rem .5rem}.book__nav:hover:not(:disabled){background:none;color:#a0522d;text-decoration:underline}
+.book__nav{background:none;border:0;box-shadow:none;color:#6b4423;font:400 1.05rem "SiteScript",cursive;padding:.3rem .5rem}.book__nav:hover:not(:disabled){background:none;color:#a0522d;text-decoration:underline}
 .book-closed{filter:none}
 .site-header.is-scrolled{background:rgba(21,19,28,.94);box-shadow:none}
 .book__spread{border-radius:10px}

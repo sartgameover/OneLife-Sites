@@ -600,8 +600,8 @@
 
   function card(m) {
     const links = [
-      m.curseforge ? `<a class="btn btn--small" href="${esc(m.curseforge)}" target="_blank" rel="noopener noreferrer">CurseForge</a>` : '',
-      m.modrinth ? `<a class="btn btn--small btn--ghost" href="${esc(m.modrinth)}" target="_blank" rel="noopener noreferrer">Modrinth</a>` : '',
+      m.curseforge ? `<a class="btn btn--small btn--cf" href="${esc(m.curseforge)}" target="_blank" rel="noopener noreferrer"><img src="assets/icons/curseforge.svg" alt="">CurseForge</a>` : '',
+      m.modrinth ? `<a class="btn btn--small btn--mr" href="${esc(m.modrinth)}" target="_blank" rel="noopener noreferrer"><img src="assets/icons/modrinth.svg" alt="">Modrinth</a>` : '',
     ].join('');
     return `<article class="mod-card reveal">
       <div class="mod-card__top">
@@ -831,7 +831,7 @@ Promise.all(['news','courts','rules','radmin','socials','contacts','vote','map',
   const g=lines(rd);
   $('radmin').innerHTML=g.length?ol(g):empty('Инструкция пока пустая (data/radmin.txt).');
   const s=lines(so).map((l)=>{const i=l.indexOf('=');return i>0?[l.slice(0,i).trim(),l.slice(i+1).trim()]:null;}).filter(Boolean);
-  document.querySelectorAll('[data-socials]').forEach((h)=>{h.innerHTML=s.length?s.map(([n,u])=>`<a href="${esc(safe(u)||'#')}" target="_blank" rel="noopener noreferrer"><img src="assets/socials/${encodeURIComponent(n)}.png" alt="" onerror="this.remove()">${esc(n)}</a>`).join(''):empty('Добавьте ссылки в data/socials.txt.');});
+  document.querySelectorAll('[data-socials]').forEach((h)=>{h.innerHTML=s.length?s.map(([n,u])=>`<a href="${esc(safe(u)||'#')}" target="_blank" rel="noopener noreferrer"><img src="assets/icons/${encodeURIComponent(n)}.png" alt="" onerror="this.remove()">${esc(n)}</a>`).join(''):empty('Добавьте ссылки в data/socials.txt.');});
   const dc=s.find(([n])=>/discord|^dc$/i.test(n));
   document.querySelectorAll('[data-discord]').forEach((a)=>{if(dc&&safe(dc[1]))a.href=dc[1];else a.addEventListener('click',(e)=>{e.preventDefault();location.hash='#contacts';});});
   const ct=lines(co).map((l)=>l.split('|').map((x)=>x.trim()));

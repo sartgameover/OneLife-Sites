@@ -1,0 +1,17 @@
+name: Update manifest
+on: {push: {branches: [main]}, workflow_dispatch: {}}
+permissions: {contents: write, pages: write}
+jobs:
+  m:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          git -c core.quotepath=off ls-files assets data | grep -v '^data/manifest.json$' | jq -R . | jq -s '{files: .}' > data/manifest.json
+          git add data/manifest.json
+          git diff --cached --quiet && exit 0
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git commit -m manifest; git push
+          gh api -X POST repos/${{ github.repository }}/pages/builds || true
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -11,3 +11,9 @@
 #wxui{position:fixed;right:12px;top:90px;z-index:9001;display:flex;flex-direction:column;gap:4px}
 #wxui button{border:0;border-radius:10px;padding:8px;background:#111a22cc;color:#fff;cursor:pointer}
 .snowman{position:fixed;bottom:4px;font-size:56px;z-index:8999;cursor:pointer}
+:root:root{--c-bg:#171c26;--c-card:#222a38;--c-surface:#33405a;--c-btn:#c9845f;--c-gold:#b9a06a;--c-amber:#e2c48d;--c-text:#ece8e1;--c-muted:#ece8e1b0;--line:#e2c48d33;--glow:0 0 24px #e2c48d22}
+.btn--cf,.btn--mr{display:inline-flex;align-items:center;gap:6px;border:0}
+.btn.btn--cf{background:linear-gradient(120deg,#111 20%,#f16436);color:#fff}
+.btn.btn--mr{background:linear-gradient(120deg,#1bd96a,#f4fff8);color:#08301a}
+.btn--cf img,.btn--mr img{width:18px;height:18px}.btn--cf img{filter:brightness(0) invert(1)}.btn--mr img{filter:brightness(0)}
+body.rolling{user-select:none;cursor:grabbing}
