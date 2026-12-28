@@ -464,7 +464,7 @@
         <nav class="nav" id="mainNav" aria-label="Основная навигация">
           ${LINKS.map((l) => `<a href="${l.href}" data-key="${l.key}">${l.label}</a>`).join('')}
         </nav>
-        <a class="btn hdr-dc" data-discord href="#contacts" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a class="btn btn--dc hdr-dc" data-discord href="#contacts" target="_blank" rel="noopener noreferrer"><img src="assets/icons/discord.svg" alt="">Discord</a>
         <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Открыть меню"><span></span><span></span><span></span></button>
       </div>
     </header>`;
@@ -831,7 +831,7 @@ Promise.all(['news','courts','rules','radmin','socials','contacts','vote','map',
   const g=lines(rd);
   $('radmin').innerHTML=g.length?ol(g):empty('Инструкция пока пустая (data/radmin.txt).');
   const s=lines(so).map((l)=>{const i=l.indexOf('=');return i>0?[l.slice(0,i).trim(),l.slice(i+1).trim()]:null;}).filter(Boolean);
-  document.querySelectorAll('[data-socials]').forEach((h)=>{h.innerHTML=s.length?s.map(([n,u])=>`<a href="${esc(safe(u)||'#')}" target="_blank" rel="noopener noreferrer"><img src="assets/icons/${encodeURIComponent(n)}.png" alt="" onerror="this.remove()">${esc(n)}</a>`).join(''):empty('Добавьте ссылки в data/socials.txt.');});
+  document.querySelectorAll('[data-socials]').forEach((h)=>{h.innerHTML=s.length?s.map(([n,u])=>`<a ${/discord/i.test(n)?'class="btn btn--dc"':''} href="${esc(safe(u)||'#')}" target="_blank" rel="noopener noreferrer"><img src="assets/icons/${/discord/i.test(n)?'discord.svg':encodeURIComponent(n)+'.png'}" alt="" onerror="this.remove()">${esc(n)}</a>`).join(''):empty('Добавьте ссылки в data/socials.txt.');});
   const dc=s.find(([n])=>/discord|^dc$/i.test(n));
   document.querySelectorAll('[data-discord]').forEach((a)=>{if(dc&&safe(dc[1]))a.href=dc[1];else a.addEventListener('click',(e)=>{e.preventDefault();location.hash='#contacts';});});
   const ct=lines(co).map((l)=>l.split('|').map((x)=>x.trim()));

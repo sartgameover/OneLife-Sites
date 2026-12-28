@@ -32,3 +32,18 @@ h1,h2{text-shadow:0 3px 0 #0007}
 h3,.btn,#info{font-family:"SiteBody",system-ui,sans-serif!important;font-weight:800;letter-spacing:.01em;line-height:1.35}
 p{text-wrap:pretty}
 #places{display:flex;flex-direction:column;gap:4px;max-height:180px;overflow:auto;flex:none}
+.btn--dc,.btn--pack{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn.btn--dc{background:linear-gradient(120deg,#3d4fe0 25%,#f2f5ff);color:#fff;border:0;text-shadow:0 1px 3px #0009}
+.btn--dc img{width:20px;height:20px}
+.btn.btn--pack{display:flex;width:100%;margin-bottom:14px}
+#modsSearch,#modsSort{background:var(--c-card);border-color:var(--line)}
+.chips button:not(.active):not([aria-pressed="true"]){background:var(--c-card);border-color:var(--line)}
+/* фракции: баннер целиком, название под ним */
+:has(>.faction-card){display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,240px));justify-content:center;gap:24px}
+.faction-card{background:none!important;border:0;overflow:visible}
+.faction-card__banner{aspect-ratio:1/2;border:0;background:none;border-radius:14px}
+.faction-card__banner img{object-fit:contain!important}
+.faction-card__banner.has-missing-img{background:var(--c-card);border:1px dashed var(--line)}
+.faction-card:hover .faction-card__banner img{transform:scale(1.03);filter:none}
+.faction-card__hint,.faction-card::before{display:none}
+.faction-card .faction-card__title{background:none;text-align:center;padding:12px 4px;font-size:1.05rem}
