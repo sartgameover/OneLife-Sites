@@ -1,6 +1,6 @@
 /* Рисунки XaeroPlus: читаются прямо из assets/map/XaeroPlusDrawing.db */
 window.OLDraw=(async()=>{const out={};try{
-const cdn='https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/';
+const cdn='js/vendor/';
 await new Promise((ok,no)=>{const s=document.createElement('script');s.src=cdn+'sql-wasm.js';s.onload=ok;s.onerror=no;document.head.append(s)});
 const SQL=await initSqlJs({locateFile:(f)=>cdn+f});
 const r=await fetch('assets/map/XaeroPlusDrawing.db',{cache:'no-cache'});if(!r.ok)return out;

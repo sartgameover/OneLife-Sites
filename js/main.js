@@ -287,7 +287,7 @@
         const info = await readInfo(dir, files);
         return {
           key: id, id, image: img ? enc(dir + img) : null,
-          title: info.title || await textOf(dir, files, 'title.txt'), date: info.date || await textOf(dir, files, 'date.txt'),
+          title: await textOf(dir, files, 'title.txt') || info.title || id, date: await textOf(dir, files, 'date.txt') || info.date,
           description: info.description || (await textOf(dir, files, 'description.txt')) || '',
         };
       }));

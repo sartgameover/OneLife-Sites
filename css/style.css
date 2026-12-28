@@ -1,5 +1,5 @@
-@font-face{font-family:"MC";font-weight:400;src:url("../assets/fonts/minecraft.ttf") format("truetype");font-display:swap}
-@font-face{font-family:"SiteHeading";font-weight:400 700;src:url("../assets/fonts/heading.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"MC";size-adjust:92%;font-weight:400;src:url("../assets/fonts/minecraft.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"SiteHeading";size-adjust:68%;font-weight:400 700;src:url("../assets/fonts/heading.ttf") format("truetype");font-display:swap}
 @font-face{font-family:"SiteBody";font-weight:200 900;src:url("../assets/fonts/body.ttf") format("truetype");font-display:swap}
 @font-face{font-family:"SiteScript";font-weight:300 700;src:url("../assets/fonts/script.ttf") format("truetype");font-display:swap}
 /* ===== OneLife — базовые стили, переменные палитры и шрифтов ===== */

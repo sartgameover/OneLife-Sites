@@ -1,1235 +1,1208 @@
 [
-    {
-        "name": "AmbientSounds",
-        "description": "Expands minecraft's ambient sounds.",
-        "version": "6.3.8",
-        "category": "Visual",
-        "icon": "assets/mods/ambientsounds.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=AmbientSounds",
-        "modrinth": "https://modrinth.com/mods?q=AmbientSounds"
-    },
-    {
-        "name": "Amplified Nether",
-        "description": "The nether explorer's simple dream: doubled height and amplified terrain. What more is needed?",
-        "version": "1.2.14",
-        "category": "World",
-        "icon": "assets/mods/amplified_nether.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/amplified-nether",
-        "modrinth": "https://modrinth.com/mod/amplified-nether"
-    },
-    {
-        "name": "Architectury",
-        "description": "A intermediary api aimed to ease developing multiplatform mods.\n",
-        "version": "13.0.8",
-        "category": "Library",
-        "icon": "assets/mods/architectury.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/architectury-api",
-        "modrinth": "https://modrinth.com/mod/architectury-api"
-    },
-    {
-        "name": "Ars Nouveau",
-        "description": "    Craft spells, create powerful baubles, and summon magical creatures!\n    ",
-        "version": "1.21.1",
-        "category": "World",
-        "icon": "assets/mods/ars_nouveau.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Ars%20Nouveau",
-        "modrinth": "https://modrinth.com/mods?q=Ars%20Nouveau"
-    },
-    {
-        "name": "Athena",
-        "description": "Crossplatform Baked Model Loader",
-        "version": "4.0.6",
-        "category": "Library",
-        "icon": "assets/mods/athena.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Athena",
-        "modrinth": "https://modrinth.com/mods?q=Athena"
-    },
-    {
-        "name": "BaguetteLib",
-        "description": "A library mod about adding more events into the modding API (and more stuff)",
-        "version": "2.0.3",
-        "category": "Library",
-        "icon": "assets/mods/baguettelib.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=BaguetteLib",
-        "modrinth": "https://modrinth.com/mods?q=BaguetteLib"
-    },
-    {
-        "name": "Better Ping Display",
-        "description": "Shows the actual ping number instead of just bars in the player list.",
-        "version": "1.1",
-        "category": "World",
-        "icon": "assets/mods/betterpingdisplay.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Better%20Ping%20Display",
-        "modrinth": "https://modrinth.com/mods?q=Better%20Ping%20Display"
-    },
-    {
-        "name": "Blueprint",
-        "description": "    The library mod used by all Abnormals mods. Adds support for various types of blocks, helps with registering, and adds tons of misc. utils.\n    Also comes with Endimator, an animation library that supports data-driven and coded animations.\n    ",
-        "version": "8.2.0",
-        "category": "Library",
-        "icon": "assets/mods/blueprint.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Blueprint",
-        "modrinth": "https://modrinth.com/mods?q=Blueprint"
-    },
-    {
-        "name": "Boatload",
-        "description": "    Adds Furnace Boats and Large Boats to make ocean exploration more interesting and interactive!\n    ",
-        "version": "6.0.2",
-        "category": "World",
-        "icon": "assets/mods/boatload.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Boatload",
-        "modrinth": "https://modrinth.com/mods?q=Boatload"
-    },
-    {
-        "name": "CameraOverhaul",
-        "description": "CameraOverhaul is a highly configurable clientside Minecraft mod that attempts to improve overall satisfaction of the game through the introduction of various camera rotations, emphasizing on the player's movement and improving visual feedback.\nStrafing and turning around will tilt the camera sideways. Jumping, falling, and moving forward or backwards will affect the camera's pitch.\nNearby explosions will shake the screen, and ceasing movement for enough time will cause the camera to gently sway around while waiting for your input.\n\nConfigurable through GUIs as well as the '.minecraft/config/cameraoverhaul.toml' file.\n\n",
-        "version": "2.1.1-neoforge+mc.1.21-1.21.1",
-        "category": "Visual",
-        "icon": "assets/mods/cameraoverhaul.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=CameraOverhaul",
-        "modrinth": "https://modrinth.com/mods?q=CameraOverhaul"
-    },
-    {
-        "name": "Carry On",
-        "description": "Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place single block Tile Entities using only their empty hands.",
-        "version": "2.2.4",
-        "category": "World",
-        "icon": "assets/mods/carryon.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Carry%20On",
-        "modrinth": "https://modrinth.com/mods?q=Carry%20On"
-    },
-    {
-        "name": "Cerbons API",
-        "description": "API Library for CERBONS's minecraft mods.",
-        "version": "1.3.0",
-        "category": "Library",
-        "icon": "assets/mods/cerbons_api.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Cerbons%20API",
-        "modrinth": "https://modrinth.com/mods?q=Cerbons%20API"
-    },
-    {
-        "name": "Cinematic Interactions",
-        "description": "First-person cinematic scenes instead of block windows: craft right on the table top, load the furnace by hand, forge at the anvil, read the book on a lectern, sit down by the fire.\n",
-        "version": "0.18.2",
-        "category": "World",
-        "icon": "assets/mods/cinematic.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Cinematic%20Interactions",
-        "modrinth": "https://modrinth.com/mods?q=Cinematic%20Interactions"
-    },
-    {
-        "name": "Cinematic Respawn",
-        "description": "Cinematic respawn experience for Minecraft.",
-        "version": "1.4.3",
-        "category": "World",
-        "icon": "assets/mods/cinematic_respawn.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Cinematic%20Respawn",
-        "modrinth": "https://modrinth.com/mods?q=Cinematic%20Respawn"
-    },
-    {
-        "name": "Classic Farlands Reforged",
-        "description": "Brings the classic style of Far Lands to Minecraft 1.21.1 on NeoForge.\n",
-        "version": "1.2.1+mc1.21.1",
-        "category": "World",
-        "icon": "assets/mods/classicfarlandsreforged.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Classic%20Farlands%20Reforged",
-        "modrinth": "https://modrinth.com/mods?q=Classic%20Farlands%20Reforged"
-    },
-    {
-        "name": "Cloth Config v15 API",
-        "description": "An API for config screens.\n",
-        "version": "15.0.140",
-        "category": "Library",
-        "icon": "assets/mods/cloth_config_v15_api.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Cloth%20Config%20v15%20API",
-        "modrinth": "https://modrinth.com/mods?q=Cloth%20Config%20v15%20API"
-    },
-    {
-        "name": "Collective",
-        "description": "Collective is a shared library with common code for all of Serilum's mods.\n",
-        "version": "8.22",
-        "category": "Library",
-        "icon": "assets/mods/collective.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Collective",
-        "modrinth": "https://modrinth.com/mods?q=Collective"
-    },
-    {
-        "name": "Continuity",
-        "description": "Continuity is a Fabric mod that allows resource packs that use the OptiFine connected textures format, OptiFine emissive textures format (only for blocks and item models), or OptiFine custom block layers format to work without OptiFine.",
-        "version": "3.0.0+1.21.neoforge",
-        "category": "Visual",
-        "icon": "assets/mods/continuity.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Continuity",
-        "modrinth": "https://modrinth.com/mods?q=Continuity"
-    },
-    {
-        "name": "Controlling",
-        "description": "Adds the ability to search for keybinds using their name in the KeyBinding menu, this allows players to easily find a key binding in the menu.",
-        "version": "19.0.5",
-        "category": "World",
-        "icon": "assets/mods/controlling.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Controlling",
-        "modrinth": "https://modrinth.com/mods?q=Controlling"
-    },
-    {
-        "name": "CraterLib",
-        "description": "    A library mod used by First Dark Development and HypherionSA Mods\n    ",
-        "version": "3.1.2",
-        "category": "Library",
-        "icon": "assets/mods/craterlib.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=CraterLib",
-        "modrinth": "https://modrinth.com/mods?q=CraterLib"
-    },
-    {
-        "name": "Create",
-        "description": "Technology that empowers the player.",
-        "version": "6.0.10",
-        "category": "Create",
-        "icon": "assets/mods/create.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create",
-        "modrinth": "https://modrinth.com/mod/create"
-    },
-    {
-        "name": "Create Aeronautics",
-        "description": "Expands the Create mod with physics-based contraptions, to build anything from cars to planes. This is a bundled JAR that contains Simulated, Aeronautics, and Offroad.",
-        "version": "1.3.3",
-        "category": "Create",
-        "icon": "assets/mods/aeronautics_bundled.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Aeronautics",
-        "modrinth": "https://modrinth.com/mods?q=Create%20Aeronautics"
-    },
-    {
-        "name": "Create Aeronautics: Toolgun",
-        "description": "A Create Aeronautics utility addon for building, moving and packing physical vehicles. Includes toolguns for blueprint work and structure adjustment, magnetic guns for vehicle control, portable printers, reusable containers and one-use vehicle containers for quick storage and release.",
-        "version": "0.2.2",
-        "category": "Create",
-        "icon": "assets/mods/create_aeronautics_toolgun.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-toolgun",
-        "modrinth": "https://modrinth.com/mod/5fUBLqeW"
-    },
-    {
-        "name": "Create Big Cannons",
-        "description": "Artillery engineering comes to Create\nAttributions:\nLogo by Milkyfur\nTextures by rbasamoyai, Milkyfur, and LopyLuna\n",
-        "version": "5.11.6",
-        "category": "Create",
-        "icon": "assets/mods/createbigcannons.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-big-cannons",
-        "modrinth": "https://modrinth.com/mod/GWp4jCJj"
-    },
-    {
-        "name": "Create Crafts & Additions",
-        "description": "Create Crafts & Additions extends Create and acts as a bridge between electric and kinetic energy from Create.\nJoin the Discord: https://discord.gg/mRbNnyKTEu\nSpecial thanks to:\nthe Create team, the Forge team, and all contributors on the CC&A discord including:\nAlphaMode, Skippyall, BobDole, legoatoom, gobiidaiah, StockiesLad, THEREDSTONEBRO lawliet__, and Uraxys.\n",
-        "version": "1.5.11",
-        "category": "Create",
-        "icon": "assets/mods/createaddition.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/createaddition",
-        "modrinth": "https://modrinth.com/mod/createaddition"
-    },
-    {
-        "name": "Create Deco",
-        "description": "Decorative options for your Create factory",
-        "version": "2.1.3",
-        "category": "Create",
-        "icon": "assets/mods/createdeco.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-deco",
-        "modrinth": "https://modrinth.com/mod/create-deco"
-    },
-    {
-        "name": "Create Diesel Generators",
-        "description": "Diesel Generators, Oil processing.",
-        "version": "1.21.1-1.3.12",
-        "category": "Create",
-        "icon": "assets/mods/create_diesel_generators.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators",
-        "modrinth": "https://modrinth.com/mod/ZM3tt6p1"
-    },
-    {
-        "name": "Create Encased",
-        "description": "Encase Your World !",
-        "version": "1.8.1-ht1",
-        "category": "Create",
-        "icon": "assets/mods/createcasing.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-encased",
-        "modrinth": "https://modrinth.com/mod/hSSqdyU1"
-    },
-    {
-        "name": "Create Ender Transmission",
-        "description": "\"Non-dimensional Machanines  Have you ever feel like you have lost your mind at formating networks?Well, this mod is for you!\"",
-        "version": "2.1.1-1.21.1",
-        "category": "Create",
-        "icon": "assets/mods/create_ender_transmission.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Ender%20Transmission",
-        "modrinth": "https://modrinth.com/mods?q=Create%20Ender%20Transmission"
-    },
-    {
-        "name": "Create Hypertube",
-        "description": "Adding a new way to move in your world",
-        "version": "0.6.0",
-        "category": "Create",
-        "icon": "assets/mods/create_hypertube.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Hypertube",
-        "modrinth": "https://modrinth.com/mods?q=Create%20Hypertube"
-    },
-    {
-        "name": "Create Jetpack",
-        "description": "Upgrade your backtank and utilize the pressurized air to fly",
-        "version": "5.1.2",
-        "category": "Create",
-        "icon": "assets/mods/create_jetpack.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Jetpack",
-        "modrinth": "https://modrinth.com/mods?q=Create%20Jetpack"
-    },
-    {
-        "name": "Create Offroad: Narrow Roads",
-        "description": "A compact wheel mount and smaller tire for paved road travelling.\n",
-        "version": "0.5.1",
-        "category": "Create",
-        "icon": "assets/mods/offroadstepup.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Offroad%3A%20Narrow%20Roads",
-        "modrinth": "https://modrinth.com/mods?q=Create%20Offroad%3A%20Narrow%20Roads"
-    },
-    {
-        "name": "Create Oh The Biomes We ve Gone Compat",
-        "description": "A Create addon for Oh The Biomes We ve Gone",
-        "version": "1.21.1",
-        "category": "Create",
-        "icon": "assets/mods/create_oh_the_biomes_we_ve_gone_compat.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Oh%20The%20Biomes%20We%20ve%20Gone%20Compat",
-        "modrinth": "https://modrinth.com/mods?q=Create%20Oh%20The%20Biomes%20We%20ve%20Gone%20Compat"
-    },
-    {
-        "name": "Create Propulsion: Simulated",
-        "description": "A mod that adds propulsion and fuel systems to Create with Sable-focused moving structure support.",
-        "version": "1.1.2",
-        "category": "Create",
-        "icon": "assets/mods/createpropulsion.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Propulsion%3A%20Simulated",
-        "modrinth": "https://modrinth.com/mods?q=Create%20Propulsion%3A%20Simulated"
-    },
-    {
-        "name": "Create Railways Navigator",
-        "description": "Get possible train connections in your world from one station to another using the Create Railways Navigator. An addon for the Create Mod.",
-        "version": "1.21.1-beta-0.9.0-C6",
-        "category": "Create",
-        "icon": "assets/mods/createrailwaysnavigator.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Railways%20Navigator",
-        "modrinth": "https://modrinth.com/mods?q=Create%20Railways%20Navigator"
-    },
-    {
-        "name": "Create Tweaked Controllers",
-        "description": "A Create Addon that adds a way of controlling contraptions using an advanced controller.\nCompatible with Create 6.0.0+\n",
-        "version": "1.21.1-1.2.7",
-        "category": "Create",
-        "icon": "assets/mods/create_tweaked_controllers.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Tweaked%20Controllers",
-        "modrinth": "https://modrinth.com/mods?q=Create%20Tweaked%20Controllers"
-    },
-    {
-        "name": "Create: Aeroworks",
-        "description": "A collection of various addons for Create Aeronautics.",
-        "version": "1.5.0",
-        "category": "Create",
-        "icon": "assets/mods/aeroworks.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Aeroworks",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20Aeroworks"
-    },
-    {
-        "name": "Create: Connected",
-        "description": "Quality-of-life blocks that you wish existed in Create.",
-        "version": "1.2.0-mc1.21.1",
-        "category": "Create",
-        "icon": "assets/mods/create_connected.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-connected",
-        "modrinth": "https://modrinth.com/mod/Vg5TIO6d"
-    },
-    {
-        "name": "Create: Copycats+",
-        "description": "All the copycats you've ever wanted, combined into a single mod!",
-        "version": "3.0.8+mc.1.21.1-neoforge",
-        "category": "Create",
-        "icon": "assets/mods/copycats.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/copycats",
-        "modrinth": "https://modrinth.com/mod/UT2M39wf"
-    },
-    {
-        "name": "Create: Dragons Plus",
-        "description": "Library mod for DragonsPlusMinecraft Create-addons.",
-        "version": "1.10.1",
-        "category": "Create",
-        "icon": "assets/mods/create_dragons_plus.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-dragons-plus",
-        "modrinth": "https://modrinth.com/mod/create-dragons-plus"
-    },
-    {
-        "name": "Create: Enchantment Industry",
-        "description": "Enchantment, Experience and Enhancement - with Create",
-        "version": "2.3.1",
-        "category": "Create",
-        "icon": "assets/mods/create_enchantment_industry.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-enchantment-industry",
-        "modrinth": "https://modrinth.com/mod/create-enchantment-industry"
-    },
-    {
-        "name": "Create: Interiors",
-        "description": "Create: Interiors is a new take on furniture, adding functional blocks that mesh seamlessly with the aesthetic and principles of the Create mod.\n",
-        "version": "0.6.1",
-        "category": "Create",
-        "icon": "assets/mods/interiors.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Interiors",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20Interiors"
-    },
-    {
-        "name": "Create: Jetpack Curios",
-        "description": "Use backtanks and jetpacks in your back curios/trinket slot.",
-        "version": "1.2.0",
-        "category": "Create",
-        "icon": "assets/mods/create_jetpack_curios.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Jetpack%20Curios",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20Jetpack%20Curios"
-    },
-    {
-        "name": "Create: More Girder",
-        "description": "Adds more girder variants to the Create mod. Based on Create: Diesel Generators andesite girder. Girder strut system adapted from Bits-n-Bobs (MIT License).",
-        "version": "2.1.1",
-        "category": "Create",
-        "icon": "assets/mods/create_more_girder.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20More%20Girder",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20More%20Girder"
-    },
-    {
-        "name": "Create: New Age",
-        "description": "An addon for the Create mod that adds integration with electricity",
-        "version": "1.1.7c+mc1.21.1",
-        "category": "Create",
-        "icon": "assets/mods/create_new_age.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20New%20Age",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20New%20Age"
-    },
-    {
-        "name": "Create: Numismatics",
-        "description": "A visually-pleasing and redstone-integrated Create-styled currency mod\n",
-        "version": "1.1.0+neoforge-mc1.21.1",
-        "category": "Create",
-        "icon": "assets/mods/numismatics.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Numismatics",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20Numismatics"
-    },
-    {
-        "name": "Create: Oxidized",
-        "description": "Adds oxidizing recipes to Create",
-        "version": "0.1.3",
-        "category": "Create",
-        "icon": "assets/mods/create_oxidized.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Oxidized",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20Oxidized"
-    },
-    {
-        "name": "Create: Power Loader",
-        "description": "Mechanical chunk loaders for Create.",
-        "version": "2.0.5-mc1.21.1",
-        "category": "Create",
-        "icon": "assets/mods/create_power_loader.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Power%20Loader",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20Power%20Loader"
-    },
-    {
-        "name": "Create: Radars",
-        "description": "Welcome to Create Radars, a mod offering a variety of tools and blocks for Surveillance, Detection, and Controlling Weapons.",
-        "version": "0.4.9.4-1.21.1",
-        "category": "Create",
-        "icon": "assets/mods/create_radars.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Radars",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20Radars"
-    },
-    {
-        "name": "Create: Steam 'n' Rails 1.21.1",
-        "description": "Unofficial port of Create: Steam 'n' Rails to 1.21.1.\n\nThis mod bring all of the features from Steam 'n' Rails to a newer Minecraft version!\n",
-        "version": "0.2.0+neoforge-mc1.21.1",
-        "category": "Create",
-        "icon": "assets/mods/railways.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Steam%20%27n%27%20Rails%201.21.1",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20Steam%20%27n%27%20Rails%201.21.1"
-    },
-    {
-        "name": "Create: The Air War",
-        "description": "This mod do for your planes helicopters and all air vehicle                  enjoy:]\n",
-        "version": "4.67",
-        "category": "Create",
-        "icon": "assets/mods/create_the_air_wars.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20The%20Air%20War",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20The%20Air%20War"
-    },
-    {
-        "name": "Create: The Factory Must Grow",
-        "description": "Create: The Factory Must Grow brings the age of steel, oil and electricity to the Create mod",
-        "version": "1.2.0",
-        "category": "Create",
-        "icon": "assets/mods/create_the_factory_must_grow.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20The%20Factory%20Must%20Grow",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20The%20Factory%20Must%20Grow"
-    },
-    {
-        "name": "Create: Vibrant Vaults",
-        "description": "Adds more item vaults to Create.",
-        "version": "0.3.2",
-        "category": "Create",
-        "icon": "assets/mods/create_vibrant_vaults.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Vibrant%20Vaults",
-        "modrinth": "https://modrinth.com/mods?q=Create%3A%20Vibrant%20Vaults"
-    },
-    {
-        "name": "CreativeCore",
-        "description": "A simple but powerful coremod.",
-        "version": "2.13.39",
-        "category": "Library",
-        "icon": "assets/mods/creativecore.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=CreativeCore",
-        "modrinth": "https://modrinth.com/mods?q=CreativeCore"
-    },
-    {
-        "name": "Curios API",
-        "description": "A flexible and expandable accessory/equipment API for users and developers.",
-        "version": "9.5.1+1.21.1",
-        "category": "Library",
-        "icon": "assets/mods/curios_api.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Curios%20API",
-        "modrinth": "https://modrinth.com/mods?q=Curios%20API"
-    },
-    {
-        "name": "Darceno's Minecarts",
-        "description": "Improves minecarts for transportation, making them faster and able to load chunks.",
-        "version": "1.4",
-        "category": "World",
-        "icon": "assets/mods/mr_darcenos_minecarts.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Darceno%27s%20Minecarts",
-        "modrinth": "https://modrinth.com/mods?q=Darceno%27s%20Minecarts"
-    },
-    {
-        "name": "Design n' Decor",
-        "description": "A mod of Qol decor",
-        "version": "2.2b",
-        "category": "World",
-        "icon": "assets/mods/dndecor.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Design%20n%27%20Decor",
-        "modrinth": "https://modrinth.com/mods?q=Design%20n%27%20Decor"
-    },
-    {
-        "name": "Distant Horizons",
-        "description": "This mod generates and renders simplified terrain beyond the normal view distance at a low performance cost. Allowing you to see much farther without turning your game into a slideshow.",
-        "version": "3.3.3",
-        "category": "Visual",
-        "icon": "assets/mods/distanthorizons.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/distant-horizons",
-        "modrinth": "https://modrinth.com/mod/distanthorizons"
-    },
-    {
-        "name": "DragonLib",
-        "description": "DragonLib is a small and simple Multiloader Minecraft Library Mod based which uses architectury and adds useful tools for all my mods. This mod adds nothing special on its own. New functionality may be added at any time when needed by my mods. If you are developer feel free to use this library in your projects.",
-        "version": "1.21.1-beta-3.0.26",
-        "category": "Library",
-        "icon": "assets/mods/dragonlib.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=DragonLib",
-        "modrinth": "https://modrinth.com/mods?q=DragonLib"
-    },
-    {
-        "name": "EMI",
-        "description": "A featureful and accessible item and recipe viewer\n",
-        "version": "1.1.24+1.21.1+neoforge",
-        "category": "Visual",
-        "icon": "assets/mods/emi.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=EMI",
-        "modrinth": "https://modrinth.com/mods?q=EMI"
-    },
-    {
-        "name": "EMI Enchanting",
-        "description": "Plugin for EMI that displays information about enchantments: how to find, what they can enchant, what enchants exclude them.",
-        "version": "0.1.2+1.21+neoforge",
-        "category": "Visual",
-        "icon": "assets/mods/emi_enchanting.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=EMI%20Enchanting",
-        "modrinth": "https://modrinth.com/mods?q=EMI%20Enchanting"
-    },
-    {
-        "name": "EMI Loot",
-        "description": "Plugin for EMI that shows chest loot, block drops, mob drops, and gameplay loot like fishing.",
-        "version": "0.7.9+1.21+neoforge",
-        "category": "Visual",
-        "icon": "assets/mods/emi_loot.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=EMI%20Loot",
-        "modrinth": "https://modrinth.com/mods?q=EMI%20Loot"
-    },
-    {
-        "name": "EMI Ores",
-        "description": "Easily view ore generation information from inside EMI.",
-        "version": "1.2+1.21.1+neoforge",
-        "category": "Visual",
-        "icon": "assets/mods/emi_ores.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=EMI%20Ores",
-        "modrinth": "https://modrinth.com/mods?q=EMI%20Ores"
-    },
-    {
-        "name": "Entity Model Features",
-        "description": "This is an expansion of the ETF mod, it adds support for OptiFine format Custom Entity Model (CEM) resource packs.\nWhile still allowing to you disable this to use a different model mod :)\n",
-        "version": "3.2.4",
-        "category": "World",
-        "icon": "assets/mods/entity_model_features.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Entity%20Model%20Features",
-        "modrinth": "https://modrinth.com/mods?q=Entity%20Model%20Features"
-    },
-    {
-        "name": "Entity Texture Features",
-        "description": "Adds support for resource-pack driven features for entity textures including some OptiFine features\nSupports OptiFine:\n - Random & Custom textures\n - Emissive textures\nWith more features such as:\n - Blinking textures\n - Player Skin support\n ",
-        "version": "7.1",
-        "category": "World",
-        "icon": "assets/mods/entity_texture_features.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Entity%20Texture%20Features",
-        "modrinth": "https://modrinth.com/mods?q=Entity%20Texture%20Features"
-    },
-    {
-        "name": "Explosion Overhaul",
-        "description": "Enhances Minecraft explosions with debris physics, screen shake, remote detonation, and cinematic effects.\n",
-        "version": "1.1.0",
-        "category": "World",
-        "icon": "assets/mods/explosionoverhaul.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Explosion%20Overhaul",
-        "modrinth": "https://modrinth.com/mods?q=Explosion%20Overhaul"
-    },
-    {
-        "name": "Exposure",
-        "description": "Camera mod with focus on process and aesthetics.",
-        "version": "1.9.18",
-        "category": "World",
-        "icon": "assets/mods/exposure.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Exposure",
-        "modrinth": "https://modrinth.com/mods?q=Exposure"
-    },
-    {
-        "name": "Extra Mod Integrations",
-        "description": "EMI addon adding support for as many mods as possible",
-        "version": "1.0.3+1.21.1",
-        "category": "World",
-        "icon": "assets/mods/extra_mod_integrations.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Extra%20Mod%20Integrations",
-        "modrinth": "https://modrinth.com/mods?q=Extra%20Mod%20Integrations"
-    },
-    {
-        "name": "Farmer's Delight",
-        "description": "A cozy farming and cooking expansion for Minecraft!",
-        "version": "1.3.2",
-        "category": "World",
-        "icon": "assets/mods/farmersdelight.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight",
-        "modrinth": "https://modrinth.com/mod/farmers-delight"
-    },
-    {
-        "name": "Fast Noise Mod",
-        "description": "This mod makes improvements to noise gen\n",
-        "version": "1.0.11a",
-        "category": "World",
-        "icon": "assets/mods/zfastnoise.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Fast%20Noise%20Mod",
-        "modrinth": "https://modrinth.com/mods?q=Fast%20Noise%20Mod"
-    },
-    {
-        "name": "Ferrite Core",
-        "description": "Reduces memory usage.\n",
-        "version": "7.0.3",
-        "category": "Library",
-        "icon": "assets/mods/ferritecore.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Ferrite%20Core",
-        "modrinth": "https://modrinth.com/mods?q=Ferrite%20Core"
-    },
-    {
-        "name": "Fog",
-        "description": "An expansive and dynamic overhaul to Minecraft's fog rendering system.",
-        "version": "1.11.0-1.21.1",
-        "category": "Visual",
-        "icon": "assets/mods/fog.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Fog",
-        "modrinth": "https://modrinth.com/mods?q=Fog"
-    },
-    {
-        "name": "Forgified Fabric API",
-        "description": "Core API module providing key hooks and intercompatibility features.",
-        "version": "1.21.1",
-        "category": "Library",
-        "icon": "assets/mods/fabric_api.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Forgified%20Fabric%20API",
-        "modrinth": "https://modrinth.com/mods?q=Forgified%20Fabric%20API"
-    },
-    {
-        "name": "Forgified Fabric API",
-        "description": "Core API module providing key hooks and intercompatibility features.",
-        "version": "1.21.1",
-        "category": "Library",
-        "icon": "assets/mods/fabric_api.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Forgified%20Fabric%20API",
-        "modrinth": "https://modrinth.com/mods?q=Forgified%20Fabric%20API"
-    },
-    {
-        "name": "Fusion",
-        "description": "Fusion allows resource packs to use additional texture and model types such as connected textures!",
-        "version": "1.2.12",
-        "category": "World",
-        "icon": "assets/mods/fusion.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Fusion",
-        "modrinth": "https://modrinth.com/mods?q=Fusion"
-    },
-    {
-        "name": "Fzzy Config",
-        "description": "Configuration engine with automatic GUI generation, client-server syncing, powerful validation and error handling, and much more.\n",
-        "version": "0.7.6+1.21+neoforge",
-        "category": "Library",
-        "icon": "assets/mods/fzzy_config.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Fzzy%20Config",
-        "modrinth": "https://modrinth.com/mods?q=Fzzy%20Config"
-    },
-    {
-        "name": "GeckoLib 4",
-        "description": "GeckoLib is an animation engine for Minecraft Mods, with support for complex 3D keyframe-based animations, 30+ easings, concurrent animation support, sound and particle keyframes, event keyframes, and more.\n",
-        "version": "4.8.4",
-        "category": "Library",
-        "icon": "assets/mods/geckolib.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=GeckoLib%204",
-        "modrinth": "https://modrinth.com/mods?q=GeckoLib%204"
-    },
-    {
-        "name": "GlitchCore",
-        "description": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
-        "version": "2.1.0.2",
-        "category": "Library",
-        "icon": "assets/mods/glitchcore.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=GlitchCore",
-        "modrinth": "https://modrinth.com/mods?q=GlitchCore"
-    },
-    {
-        "name": "Iceberg",
-        "description": "A library containing events, helpers, and utilities to make modding easier.",
-        "version": "1.3.3",
-        "category": "World",
-        "icon": "assets/mods/iceberg.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Iceberg",
-        "modrinth": "https://modrinth.com/mods?q=Iceberg"
-    },
-    {
-        "name": "Immersive Paintings",
-        "description": "Use your own paintings!",
-        "version": "0.7.8",
-        "category": "World",
-        "icon": "assets/mods/immersive_paintings.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Immersive%20Paintings",
-        "modrinth": "https://modrinth.com/mods?q=Immersive%20Paintings"
-    },
-    {
-        "name": "Inventory Profiles Next",
-        "description": "\"Inventory Profiles Next\"\n",
-        "version": "2.2.5",
-        "category": "Gameplay",
-        "icon": "assets/mods/inventoryprofilesnext.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Inventory%20Profiles%20Next",
-        "modrinth": "https://modrinth.com/mods?q=Inventory%20Profiles%20Next"
-    },
-    {
-        "name": "Iris",
-        "description": "Iris is a modern shaders mod for Minecraft intended to be compatible with existing OptiFine shader packs.\n",
-        "version": "1.8.14-beta.1+mc1.21.1",
-        "category": "Visual",
-        "icon": "assets/mods/iris.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Iris",
-        "modrinth": "https://modrinth.com/mods?q=Iris"
-    },
-    {
-        "name": "Iron's Lib",
-        "description": "Provides common functionality and content for Iron431's mods.\n",
-        "version": "1.21.1-2.5.0",
-        "category": "Library",
-        "icon": "assets/mods/irons_lib.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Iron%27s%20Lib",
-        "modrinth": "https://modrinth.com/mods?q=Iron%27s%20Lib"
-    },
-    {
-        "name": "Iron's Spells 'n Spellbooks",
-        "description": "A magic mod for Minecraft returning to the classic RPG spellcasting fantasy.",
-        "version": "1.21.1-3.16.4",
-        "category": "Gameplay",
-        "icon": "assets/mods/irons_spellbooks.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Iron%27s%20Spells%20%27n%20Spellbooks",
-        "modrinth": "https://modrinth.com/mods?q=Iron%27s%20Spells%20%27n%20Spellbooks"
-    },
-    {
-        "name": "Jade",
-        "description": "Minecraft mod shows what you are looking at. (Hwyla fork)",
-        "version": "1.21.1",
-        "category": "Visual",
-        "icon": "assets/mods/jade.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Jade",
-        "modrinth": "https://modrinth.com/mods?q=Jade"
-    },
-    {
-        "name": "Jade Addons",
-        "description": "Jade additional mod supports",
-        "version": "1.21.1",
-        "category": "Visual",
-        "icon": "assets/mods/jade_addons.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Jade%20Addons",
-        "modrinth": "https://modrinth.com/mods?q=Jade%20Addons"
-    },
-    {
-        "name": "Just Enough Items",
-        "description": "JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance.\n",
-        "version": "19.27.0.340",
-        "category": "World",
-        "icon": "assets/mods/just_enough_items.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Just%20Enough%20Items",
-        "modrinth": "https://modrinth.com/mods?q=Just%20Enough%20Items"
-    },
-    {
-        "name": "Just Enough Resources",
-        "description": "Adds Resources and Mob Drops to JEI\n",
-        "version": "1.6.0.66",
-        "category": "World",
-        "icon": "assets/mods/just_enough_resources.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Just%20Enough%20Resources",
-        "modrinth": "https://modrinth.com/mods?q=Just%20Enough%20Resources"
-    },
-    {
-        "name": "Just Zoom",
-        "description": "Improvements for the Spyglass and zooming via keybind!",
-        "version": "3.1.0",
-        "category": "World",
-        "icon": "assets/mods/justzoom.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Just%20Zoom",
-        "modrinth": "https://modrinth.com/mods?q=Just%20Zoom"
-    },
-    {
-        "name": "Konkrete",
-        "description": "Library for Keksuccino's mods.",
-        "version": "1.9.9",
-        "category": "World",
-        "icon": "assets/mods/konkrete.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Konkrete",
-        "modrinth": "https://modrinth.com/mods?q=Konkrete"
-    },
-    {
-        "name": "LAN World Plug-n-Play",
-        "description": "Provides a better UI than the vanilla Minecraft \\\"Open to LAN\\\" screen, which now also:\n1. Allows for a port customization\n2. Allows a user to disable the online mode, so that unauthenticated players can also join.\n3. UPnP support.\n",
-        "version": "1.9.0",
-        "category": "World",
-        "icon": "assets/mods/mcwifipnp.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=LAN%20World%20Plug-n-Play",
-        "modrinth": "https://modrinth.com/mods?q=LAN%20World%20Plug-n-Play"
-    },
-    {
-        "name": "Lexiconfig",
-        "description": "This is a config API that aims to provide many integrations alongside other libraries, and to be as easy as possible to use, for both developers and users alike.",
-        "version": "1.4.21-novel",
-        "category": "Library",
-        "icon": "assets/mods/lexiconfig.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Lexiconfig",
-        "modrinth": "https://modrinth.com/mods?q=Lexiconfig"
-    },
-    {
-        "name": "libIPN",
-        "description": "\"Inventory Profiles Next Settings and GUI Library\"\n",
-        "version": "6.6.3",
-        "category": "Library",
-        "icon": "assets/mods/libipn.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=libIPN",
-        "modrinth": "https://modrinth.com/mods?q=libIPN"
-    },
-    {
-        "name": "Moonlight Lib",
-        "description": "A small library with many cool unique features, from dynamic asset generation to dynamic villager schedules, data driven trades and Map Markers, simple multi loader utilities and more",
-        "version": "1.21.1-3.0.22",
-        "category": "Library",
-        "icon": "assets/mods/moonlight.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Moonlight%20Lib",
-        "modrinth": "https://modrinth.com/mods?q=Moonlight%20Lib"
-    },
-    {
-        "name": "MossyLib",
-        "description": "Library with basic utilities for Mossy projects.",
-        "version": "1.5.0+1.21.1+neoforge",
-        "category": "Library",
-        "icon": "assets/mods/mossylib.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=MossyLib",
-        "modrinth": "https://modrinth.com/mods?q=MossyLib"
-    },
-    {
-        "name": "MRU",
-        "description": "A library mod which provides various utilities for Cassian and IMB11's mods.",
-        "version": "1.0.30+1.21.1",
-        "category": "World",
-        "icon": "assets/mods/mru.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=MRU",
-        "modrinth": "https://modrinth.com/mods?q=MRU"
-    },
-    {
-        "name": "NotEnoughAnimations",
-        "description": "Adding and improving animations in Third-Person.\n",
-        "version": "1.12.8",
-        "category": "Visual",
-        "icon": "assets/mods/notenoughanimations.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=NotEnoughAnimations",
-        "modrinth": "https://modrinth.com/mods?q=NotEnoughAnimations"
-    },
-    {
-        "name": "Numismatics Treasury",
-        "description": "Bank transfers, server shops and a global player auction house for Numismatics.\n",
-        "version": "1.0.2",
-        "category": "Gameplay",
-        "icon": "assets/mods/numismatics_treasury.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Numismatics%20Treasury",
-        "modrinth": "https://modrinth.com/mods?q=Numismatics%20Treasury"
-    },
-    {
-        "name": "Open Parties and Claims",
-        "description": "This mod adds the ability to claim and to forceload world chunks, as well as create and manage player parties. It also gives server owners powerful controls over their players' usage of the mod's features.\nThe mod's API allows other mods or plugins to easily interact with the parties and the chunk claims, both on the server and the client side.\nXaero's Minimap mod and World Map mods are recommended in order to fully experience everything that this mod has to offer.",
-        "version": "0.27.5",
-        "category": "Gameplay",
-        "icon": "assets/mods/openpartiesandclaims.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Open%20Parties%20and%20Claims",
-        "modrinth": "https://modrinth.com/mods?q=Open%20Parties%20and%20Claims"
-    },
-    {
-        "name": "oωo",
-        "description": "yes its bad i know thanks\n",
-        "version": "0.12.15.5-beta.1+1.21",
-        "category": "World",
-        "icon": "assets/mods/owo.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=o%CF%89o",
-        "modrinth": "https://modrinth.com/mods?q=o%CF%89o"
-    },
-    {
-        "name": "PacketFixer",
-        "description": "A simple mod to solve various problems with packets.\n",
-        "version": "3.3.1",
-        "category": "World",
-        "icon": "assets/mods/packetfixer.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=PacketFixer",
-        "modrinth": "https://modrinth.com/mods?q=PacketFixer"
-    },
-    {
-        "name": "Particle Core",
-        "description": "Particle optimizations. Particle culling, rendering optimization, and configurable disabling of particles.\n",
-        "version": "0.3.3+1.21+neoforge",
-        "category": "Library",
-        "icon": "assets/mods/particle_core.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Particle%20Core",
-        "modrinth": "https://modrinth.com/mods?q=Particle%20Core"
-    },
-    {
-        "name": "Platform",
-        "description": "Cross-Platform library mod based on Architectury to access both Forge and Fabric APIs",
-        "version": "1.3.3",
-        "category": "Library",
-        "icon": "assets/mods/platform.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Platform",
-        "modrinth": "https://modrinth.com/mods?q=Platform"
-    },
-    {
-        "name": "Player Animator",
-        "description": "A lightweight library to easily animate the player",
-        "version": "2.0.4+1.21.1",
-        "category": "World",
-        "icon": "assets/mods/player_animator.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Player%20Animator",
-        "modrinth": "https://modrinth.com/mods?q=Player%20Animator"
-    },
-    {
-        "name": "Resourceful Lib",
-        "description": "Team Resourceful Library",
-        "version": "3.0.12",
-        "category": "Library",
-        "icon": "assets/mods/resourceful_lib.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Resourceful%20Lib",
-        "modrinth": "https://modrinth.com/mods?q=Resourceful%20Lib"
-    },
-    {
-        "name": "Ritchie's Projectile Library",
-        "description": "A Minecraft modding library for better projectiles.",
-        "version": "2.1.2",
-        "category": "Library",
-        "icon": "assets/mods/ritchiesprojectilelib.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Ritchie%27s%20Projectile%20Library",
-        "modrinth": "https://modrinth.com/mods?q=Ritchie%27s%20Projectile%20Library"
-    },
-    {
-        "name": "Sable",
-        "description": "Interactive moving block structures with physics.",
-        "version": "2.0.3",
-        "category": "World",
-        "icon": "assets/mods/sable.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sable",
-        "modrinth": "https://modrinth.com/mods?q=Sable"
-    },
-    {
-        "name": "Sable Physics Tree",
-        "description": "Turns felled tree crowns into Sable physics objects.",
-        "version": "0.1.1",
-        "category": "World",
-        "icon": "assets/mods/sable_physics_tree.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sable%20Physics%20Tree",
-        "modrinth": "https://modrinth.com/mods?q=Sable%20Physics%20Tree"
-    },
-    {
-        "name": "Scholar",
-        "description": "Book improvements: two-page view, easy formatting, lectern editing, colored books, reading animation, QOL-features and more.",
-        "version": "1.2.3",
-        "category": "World",
-        "icon": "assets/mods/scholar.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Scholar",
-        "modrinth": "https://modrinth.com/mods?q=Scholar"
-    },
-    {
-        "name": "Searchables",
-        "description": "A library mod to facilitate adding search bars with auto complete and search types.",
-        "version": "1.0.2",
-        "category": "World",
-        "icon": "assets/mods/searchables.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Searchables",
-        "modrinth": "https://modrinth.com/mods?q=Searchables"
-    },
-    {
-        "name": "Serene Seasons",
-        "description": "Adds seasons with changing colors, temperature shifting, and more!",
-        "version": "10.1.0.3",
-        "category": "World",
-        "icon": "assets/mods/serene_seasons.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Serene%20Seasons",
-        "modrinth": "https://modrinth.com/mods?q=Serene%20Seasons"
-    },
-    {
-        "name": "Simple Radio",
-        "description": "Adds a simple radio item for the Simple Voice Chat mod!",
-        "version": "1.21.1-4.5.7.9",
-        "category": "Gameplay",
-        "icon": "assets/mods/simple_radio.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Simple%20Radio",
-        "modrinth": "https://modrinth.com/mods?q=Simple%20Radio"
-    },
-    {
-        "name": "Simple Voice Chat",
-        "description": "A working voice chat in Minecraft!",
-        "version": "1.21.1-2.6.20",
-        "category": "World",
-        "icon": "assets/mods/voicechat.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Simple%20Voice%20Chat",
-        "modrinth": "https://modrinth.com/mods?q=Simple%20Voice%20Chat"
-    },
-    {
-        "name": "Sit",
-        "description": "Allows you to sit on slabs and stairs.",
-        "version": "1.21.1",
-        "category": "Gameplay",
-        "icon": "assets/mods/sit.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sit",
-        "modrinth": "https://modrinth.com/mods?q=Sit"
-    },
-    {
-        "name": "Sodium",
-        "description": "Sodium is a powerful rendering engine for Minecraft which improves frame rates and reduces lag spikes.\n",
-        "version": "0.8.13+mc1.21.1",
-        "category": "Visual",
-        "icon": "assets/mods/sodium.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium",
-        "modrinth": "https://modrinth.com/mod/sodium"
-    },
-    {
-        "name": "Sodium Extra",
-        "description": "Features that shouldn't be in Sodium.\n",
-        "version": "0.9.5+mc1.21.1",
-        "category": "Visual",
-        "icon": "assets/mods/sodium_extra.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sodium%20Extra",
-        "modrinth": "https://modrinth.com/mods?q=Sodium%20Extra"
-    },
-    {
-        "name": "Sodium+Sable",
-        "description": "Adds Compat To Sable And Sodium",
-        "version": "1.0.0",
-        "category": "Visual",
-        "icon": "assets/mods/sodium_plus_sable.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sodium%2BSable",
-        "modrinth": "https://modrinth.com/mods?q=Sodium%2BSable"
-    },
-    {
-        "name": "Sophisticated Backpacks",
-        "description": "Fancy and functional backpacks.",
-        "version": "3.25.49",
-        "category": "Gameplay",
-        "icon": "assets/mods/sophisticatedbackpacks.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sophisticated%20Backpacks",
-        "modrinth": "https://modrinth.com/mods?q=Sophisticated%20Backpacks"
-    },
-    {
-        "name": "Sophisticated Backpacks Create Integration",
-        "description": "Full Featured Sophisticated Backpacks on Create Contraptions",
-        "version": "0.1.5",
-        "category": "Create",
-        "icon": "assets/mods/sophisticatedbackpackscreateintegration.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sophisticated%20Backpacks%20Create%20Integration",
-        "modrinth": "https://modrinth.com/mods?q=Sophisticated%20Backpacks%20Create%20Integration"
-    },
-    {
-        "name": "Sophisticated Core",
-        "description": "A library / shared functionality mod for Sophisticated Storage and Backpacks",
-        "version": "1.4.42",
-        "category": "Library",
-        "icon": "assets/mods/sophisticated_core.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sophisticated%20Core",
-        "modrinth": "https://modrinth.com/mods?q=Sophisticated%20Core"
-    },
-    {
-        "name": "Steel armor blocks",
-        "description": "",
-        "version": "1.4.3",
-        "category": "World",
-        "icon": "assets/mods/steel_armor_blocks.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Steel%20armor%20blocks",
-        "modrinth": "https://modrinth.com/mods?q=Steel%20armor%20blocks"
-    },
-    {
-        "name": "StreamsReflowing",
-        "description": "Adds flowing streams, rivers and lakes to any terrain.",
-        "version": "2.15.0",
-        "category": "World",
-        "icon": "assets/mods/streamsreflowing.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=StreamsReflowing",
-        "modrinth": "https://modrinth.com/mods?q=StreamsReflowing"
-    },
-    {
-        "name": "TerraBlender",
-        "description": "A library mod for adding biomes in a simple and compatible manner with Minecraft's new biome/terrain system.",
-        "version": "1.21.1",
-        "category": "World",
-        "icon": "assets/mods/terrablender.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=TerraBlender",
-        "modrinth": "https://modrinth.com/mods?q=TerraBlender"
-    },
-    {
-        "name": "Timeless & Classics Guns: Zero",
-        "description": "",
-        "version": "1.1.8-hotfix-r1",
-        "category": "World",
-        "icon": "assets/mods/timeless_classics_guns_zero.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Timeless%20%26%20Classics%20Guns%3A%20Zero",
-        "modrinth": "https://modrinth.com/mods?q=Timeless%20%26%20Classics%20Guns%3A%20Zero"
-    },
-    {
-        "name": "Trade Cycling",
-        "description": "The trade cycling functionality from Easy Villagers.",
-        "version": "1.21.1-1.0.18",
-        "category": "Gameplay",
-        "icon": "assets/mods/trade_cycling.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Trade%20Cycling",
-        "modrinth": "https://modrinth.com/mods?q=Trade%20Cycling"
-    },
-    {
-        "name": "Traveler's Backpack",
-        "description": "Unique and upgradeable backpacks with customization, Curios API/Accessories integration and more!",
-        "version": "10.1.36",
-        "category": "Gameplay",
-        "icon": "assets/mods/travelersbackpack.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Traveler%27s%20Backpack",
-        "modrinth": "https://modrinth.com/mods?q=Traveler%27s%20Backpack"
-    },
-    {
-        "name": "VanillaBackport",
-        "description": "Backporting Minecraft Features to previous versions!",
-        "version": "1.1.7.6",
-        "category": "World",
-        "icon": "assets/mods/vanillabackport.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=VanillaBackport",
-        "modrinth": "https://modrinth.com/mods?q=VanillaBackport"
-    },
-    {
-        "name": "Veil",
-        "description": "Veil is a sophisticated collection of tools and utilities designed to facilitate advanced rendering for Minecraft mod developers. Our goal is to enable more modern game-engine level content in Java Minecraft, pushing the boundaries of what is possible in modding.",
-        "version": "4.4.1",
-        "category": "Visual",
-        "icon": "assets/mods/veil.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Veil",
-        "modrinth": "https://modrinth.com/mods?q=Veil"
-    },
-    {
-        "name": "Vista",
-        "description": "The tech blocks you never knew you needed",
-        "version": "1.21.1-5.1.0",
-        "category": "Visual",
-        "icon": "assets/mods/vista.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Vista",
-        "modrinth": "https://modrinth.com/mods?q=Vista"
-    },
-    {
-        "name": "VoidFog",
-        "description": "\n    ",
-        "version": "1.21.1-2.1.36",
-        "category": "Visual",
-        "icon": "assets/mods/voidfog.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=VoidFog",
-        "modrinth": "https://modrinth.com/mods?q=VoidFog"
-    },
-    {
-        "name": "Whitecap",
-        "description": "Whitecap gives the ocean real, moving swell and sends white surf rolling into every shoreline — bands that\nform far offshore, steepen as the water shallows, break into foam and run up the sand before draining back.\nIt draws its own water surface, in its own render pass, with its own shader, rather than hooking the one\nvanilla already draws — so unlike every other approach to this, it keeps working under Sodium. The sea is\nbaked once per chunk and animated entirely on the GPU, so the waves cost the same at the horizon as at your\nfeet. Configure it from Sodium's video settings.\nInstall it on a server too and the sea becomes physical for everyone: the server floats its boats (and Sable\nships) on the same swell, lets boats ride the tallest storm crest, and sends every player its sea. Either side\nworks without the other.\n",
-        "version": "1.3.0",
-        "category": "World",
-        "icon": "assets/mods/whitecap.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Whitecap",
-        "modrinth": "https://modrinth.com/mods?q=Whitecap"
-    },
-    {
-        "name": "WorldEdit",
-        "description": "WorldEdit is an easy-to-use in-game world editor for Minecraft, supporting both single- and multi-player.\n",
-        "version": "7.3.8+6939-7d32b45",
-        "category": "Visual",
-        "icon": "assets/mods/worldedit.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=WorldEdit",
-        "modrinth": "https://modrinth.com/mods?q=WorldEdit"
-    },
-    {
-        "name": "WunderLib",
-        "description": "A UI, Math and Networking Library",
-        "version": "21.0.10",
-        "category": "Library",
-        "icon": "assets/mods/wunderlib.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=WunderLib",
-        "modrinth": "https://modrinth.com/mods?q=WunderLib"
-    },
-    {
-        "name": "Xaero's Minimap",
-        "description": "The most vanilla-looking minimap for Minecraft.",
-        "version": "26.1.0",
-        "category": "Visual",
-        "icon": "assets/mods/xaeros_minimap.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
-        "modrinth": "https://modrinth.com/mod/xaeros-minimap"
-    },
-    {
-        "name": "Xaero's World Map",
-        "description": "A self-writing fullscreen map which also works as an add-on to Xaero's Minimap.",
-        "version": "1.41.0",
-        "category": "Visual",
-        "icon": "assets/mods/xaeros_world_map.png",
-        "curseforge": "https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map",
-        "modrinth": "https://modrinth.com/mod/xaeros-world-map"
-    },
-    {
-        "name": "XaeroPlus",
-        "description": "Xaero WorldMap / Minimap Extra Features\n",
-        "version": "2.32.0",
-        "category": "Visual",
-        "icon": "assets/mods/xaeroplus.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=XaeroPlus",
-        "modrinth": "https://modrinth.com/mods?q=XaeroPlus"
-    },
-    {
-        "name": "YetAnotherConfigLib",
-        "description": "YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft.\n",
-        "version": "3.8.2+1.21.1-neoforge",
-        "category": "Library",
-        "icon": "assets/mods/yet_another_config_lib_v3.png",
-        "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=YetAnotherConfigLib",
-        "modrinth": "https://modrinth.com/mods?q=YetAnotherConfigLib"
-    }
+  {
+    "name": "AmbientSounds",
+    "description": "Expands minecraft's ambient sounds.",
+    "version": "6.3.8",
+    "category": "Visual",
+    "icon": "assets/mods/ambientsounds.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=AmbientSounds",
+    "modrinth": "https://modrinth.com/mods?q=AmbientSounds"
+  },
+  {
+    "name": "Amplified Nether",
+    "description": "The nether explorer's simple dream: doubled height and amplified terrain. What more is needed?",
+    "version": "1.2.14",
+    "category": "World",
+    "icon": "assets/mods/amplified_nether.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/amplified-nether",
+    "modrinth": "https://modrinth.com/mod/amplified-nether"
+  },
+  {
+    "name": "Architectury",
+    "description": "A intermediary api aimed to ease developing multiplatform mods.\n",
+    "version": "13.0.8",
+    "category": "Library",
+    "icon": "assets/mods/architectury.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/architectury-api",
+    "modrinth": "https://modrinth.com/mod/architectury-api"
+  },
+  {
+    "name": "Ars Nouveau",
+    "description": "    Craft spells, create powerful baubles, and summon magical creatures!\n    ",
+    "version": "1.21.1",
+    "category": "Gameplay",
+    "icon": "assets/mods/ars_nouveau.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Ars%20Nouveau",
+    "modrinth": "https://modrinth.com/mods?q=Ars%20Nouveau"
+  },
+  {
+    "name": "Athena",
+    "description": "Crossplatform Baked Model Loader",
+    "version": "4.0.6",
+    "category": "Library",
+    "icon": "assets/mods/athena.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Athena",
+    "modrinth": "https://modrinth.com/mods?q=Athena"
+  },
+  {
+    "name": "BaguetteLib",
+    "description": "A library mod about adding more events into the modding API (and more stuff)",
+    "version": "2.0.3",
+    "category": "Library",
+    "icon": "assets/mods/baguettelib.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=BaguetteLib",
+    "modrinth": "https://modrinth.com/mods?q=BaguetteLib"
+  },
+  {
+    "name": "Better Ping Display",
+    "description": "Shows the actual ping number instead of just bars in the player list.",
+    "version": "1.1",
+    "category": "Visual",
+    "icon": "assets/mods/betterpingdisplay.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Better%20Ping%20Display",
+    "modrinth": "https://modrinth.com/mods?q=Better%20Ping%20Display"
+  },
+  {
+    "name": "Blueprint",
+    "description": "    The library mod used by all Abnormals mods. Adds support for various types of blocks, helps with registering, and adds tons of misc. utils.\n    Also comes with Endimator, an animation library that supports data-driven and coded animations.\n    ",
+    "version": "8.2.0",
+    "category": "Library",
+    "icon": "assets/mods/blueprint.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Blueprint",
+    "modrinth": "https://modrinth.com/mods?q=Blueprint"
+  },
+  {
+    "name": "Boatload",
+    "description": "    Adds Furnace Boats and Large Boats to make ocean exploration more interesting and interactive!\n    ",
+    "version": "6.0.2",
+    "category": "Blocks",
+    "icon": "assets/mods/boatload.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Boatload",
+    "modrinth": "https://modrinth.com/mods?q=Boatload"
+  },
+  {
+    "name": "CameraOverhaul",
+    "description": "CameraOverhaul is a highly configurable clientside Minecraft mod that attempts to improve overall satisfaction of the game through the introduction of various camera rotations, emphasizing on the player's movement and improving visual feedback.\nStrafing and turning around will tilt the camera sideways. Jumping, falling, and moving forward or backwards will affect the camera's pitch.\nNearby explosions will shake the screen, and ceasing movement for enough time will cause the camera to gently sway around while waiting for your input.\n\nConfigurable through GUIs as well as the '.minecraft/config/cameraoverhaul.toml' file.\n\n",
+    "version": "2.1.1-neoforge+mc.1.21-1.21.1",
+    "category": "Visual",
+    "icon": "assets/mods/cameraoverhaul.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=CameraOverhaul",
+    "modrinth": "https://modrinth.com/mods?q=CameraOverhaul"
+  },
+  {
+    "name": "Carry On",
+    "description": "Carry On is a simple mod that improves game interaction by allowing players to pick up, carry, and place single block Tile Entities using only their empty hands.",
+    "version": "2.2.4",
+    "category": "Gameplay",
+    "icon": "assets/mods/carryon.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Carry%20On",
+    "modrinth": "https://modrinth.com/mods?q=Carry%20On"
+  },
+  {
+    "name": "Cerbons API",
+    "description": "API Library for CERBONS's minecraft mods.",
+    "version": "1.3.0",
+    "category": "Library",
+    "icon": "assets/mods/cerbons_api.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Cerbons%20API",
+    "modrinth": "https://modrinth.com/mods?q=Cerbons%20API"
+  },
+  {
+    "name": "Cinematic Interactions",
+    "description": "First-person cinematic scenes instead of block windows: craft right on the table top, load the furnace by hand, forge at the anvil, read the book on a lectern, sit down by the fire.\n",
+    "version": "0.18.2",
+    "category": "Visual",
+    "icon": "assets/mods/cinematic.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Cinematic%20Interactions",
+    "modrinth": "https://modrinth.com/mods?q=Cinematic%20Interactions"
+  },
+  {
+    "name": "Classic Farlands Reforged",
+    "description": "Brings the classic style of Far Lands to Minecraft 1.21.1 on NeoForge.\n",
+    "version": "1.2.1+mc1.21.1",
+    "category": "World",
+    "icon": "assets/mods/classicfarlandsreforged.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Classic%20Farlands%20Reforged",
+    "modrinth": "https://modrinth.com/mods?q=Classic%20Farlands%20Reforged"
+  },
+  {
+    "name": "Cloth Config v15 API",
+    "description": "An API for config screens.\n",
+    "version": "15.0.140",
+    "category": "Library",
+    "icon": "assets/mods/cloth_config_v15_api.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Cloth%20Config%20v15%20API",
+    "modrinth": "https://modrinth.com/mods?q=Cloth%20Config%20v15%20API"
+  },
+  {
+    "name": "Collective",
+    "description": "Collective is a shared library with common code for all of Serilum's mods.\n",
+    "version": "8.22",
+    "category": "Library",
+    "icon": "assets/mods/collective.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Collective",
+    "modrinth": "https://modrinth.com/mods?q=Collective"
+  },
+  {
+    "name": "Continuity",
+    "description": "Continuity is a Fabric mod that allows resource packs that use the OptiFine connected textures format, OptiFine emissive textures format (only for blocks and item models), or OptiFine custom block layers format to work without OptiFine.",
+    "version": "3.0.0+1.21.neoforge",
+    "category": "Visual",
+    "icon": "assets/mods/continuity.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Continuity",
+    "modrinth": "https://modrinth.com/mods?q=Continuity"
+  },
+  {
+    "name": "Controlling",
+    "description": "Adds the ability to search for keybinds using their name in the KeyBinding menu, this allows players to easily find a key binding in the menu.",
+    "version": "19.0.5",
+    "category": "Visual",
+    "icon": "assets/mods/controlling.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Controlling",
+    "modrinth": "https://modrinth.com/mods?q=Controlling"
+  },
+  {
+    "name": "CraterLib",
+    "description": "    A library mod used by First Dark Development and HypherionSA Mods\n    ",
+    "version": "3.1.2",
+    "category": "Library",
+    "icon": "assets/mods/craterlib.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=CraterLib",
+    "modrinth": "https://modrinth.com/mods?q=CraterLib"
+  },
+  {
+    "name": "Create",
+    "description": "Technology that empowers the player.",
+    "version": "6.0.10",
+    "category": "Create",
+    "icon": "assets/mods/create.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create",
+    "modrinth": "https://modrinth.com/mod/create"
+  },
+  {
+    "name": "Create Aeronautics",
+    "description": "Expands the Create mod with physics-based contraptions, to build anything from cars to planes. This is a bundled JAR that contains Simulated, Aeronautics, and Offroad.",
+    "version": "1.3.3",
+    "category": "Create",
+    "icon": "assets/mods/aeronautics_bundled.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Aeronautics",
+    "modrinth": "https://modrinth.com/mods?q=Create%20Aeronautics"
+  },
+  {
+    "name": "Create Aeronautics: Toolgun",
+    "description": "A Create Aeronautics utility addon for building, moving and packing physical vehicles. Includes toolguns for blueprint work and structure adjustment, magnetic guns for vehicle control, portable printers, reusable containers and one-use vehicle containers for quick storage and release.",
+    "version": "0.2.2",
+    "category": "Create",
+    "icon": "assets/mods/create_aeronautics_toolgun.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-toolgun",
+    "modrinth": "https://modrinth.com/mod/5fUBLqeW"
+  },
+  {
+    "name": "Create Big Cannons",
+    "description": "Artillery engineering comes to Create\nAttributions:\nLogo by Milkyfur\nTextures by rbasamoyai, Milkyfur, and LopyLuna\n",
+    "version": "5.11.6",
+    "category": "Create",
+    "icon": "assets/mods/createbigcannons.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-big-cannons",
+    "modrinth": "https://modrinth.com/mod/GWp4jCJj"
+  },
+  {
+    "name": "Create Crafts & Additions",
+    "description": "Create Crafts & Additions extends Create and acts as a bridge between electric and kinetic energy from Create.\nJoin the Discord: https://discord.gg/mRbNnyKTEu\nSpecial thanks to:\nthe Create team, the Forge team, and all contributors on the CC&A discord including:\nAlphaMode, Skippyall, BobDole, legoatoom, gobiidaiah, StockiesLad, THEREDSTONEBRO lawliet__, and Uraxys.\n",
+    "version": "1.5.11",
+    "category": "Create",
+    "icon": "assets/mods/createaddition.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/createaddition",
+    "modrinth": "https://modrinth.com/mod/createaddition"
+  },
+  {
+    "name": "Create Deco",
+    "description": "Decorative options for your Create factory",
+    "version": "2.1.3",
+    "category": "Create",
+    "icon": "assets/mods/createdeco.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-deco",
+    "modrinth": "https://modrinth.com/mod/create-deco"
+  },
+  {
+    "name": "Create Diesel Generators",
+    "description": "Diesel Generators, Oil processing.",
+    "version": "1.21.1-1.3.12",
+    "category": "Create",
+    "icon": "assets/mods/create_diesel_generators.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-diesel-generators",
+    "modrinth": "https://modrinth.com/mod/ZM3tt6p1"
+  },
+  {
+    "name": "Create Encased",
+    "description": "Encase Your World !",
+    "version": "1.8.1-ht1",
+    "category": "Create",
+    "icon": "assets/mods/createcasing.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-encased",
+    "modrinth": "https://modrinth.com/mod/hSSqdyU1"
+  },
+  {
+    "name": "Create Ender Transmission",
+    "description": "\"Non-dimensional Machanines  Have you ever feel like you have lost your mind at formating networks?Well, this mod is for you!\"",
+    "version": "2.1.1-1.21.1",
+    "category": "Create",
+    "icon": "assets/mods/create_ender_transmission.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Ender%20Transmission",
+    "modrinth": "https://modrinth.com/mods?q=Create%20Ender%20Transmission"
+  },
+  {
+    "name": "Create Hypertube",
+    "description": "Adding a new way to move in your world",
+    "version": "0.6.0",
+    "category": "Create",
+    "icon": "assets/mods/create_hypertube.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/hypertubes",
+    "modrinth": "https://modrinth.com/mod/hypertube"
+  },
+  {
+    "name": "Create Jetpack",
+    "description": "Upgrade your backtank and utilize the pressurized air to fly",
+    "version": "5.1.2",
+    "category": "Create",
+    "icon": "assets/mods/create_jetpack.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Jetpack",
+    "modrinth": "https://modrinth.com/mods?q=Create%20Jetpack"
+  },
+  {
+    "name": "Create Offroad: Narrow Roads",
+    "description": "A compact wheel mount and smaller tire for paved road travelling.\n",
+    "version": "0.5.1",
+    "category": "Create",
+    "icon": "assets/mods/offroadstepup.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Offroad%3A%20Narrow%20Roads",
+    "modrinth": "https://modrinth.com/mods?q=Create%20Offroad%3A%20Narrow%20Roads"
+  },
+  {
+    "name": "Create Oh The Biomes We ve Gone Compat",
+    "description": "A Create addon for Oh The Biomes We ve Gone",
+    "version": "1.21.1",
+    "category": "Create",
+    "icon": "assets/mods/create_oh_the_biomes_we_ve_gone_compat.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Oh%20The%20Biomes%20We%20ve%20Gone%20Compat",
+    "modrinth": "https://modrinth.com/mods?q=Create%20Oh%20The%20Biomes%20We%20ve%20Gone%20Compat"
+  },
+  {
+    "name": "Create Propulsion: Simulated",
+    "description": "A mod that adds propulsion and fuel systems to Create with Sable-focused moving structure support.",
+    "version": "1.1.2",
+    "category": "Create",
+    "icon": "assets/mods/createpropulsion.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Propulsion%3A%20Simulated",
+    "modrinth": "https://modrinth.com/mods?q=Create%20Propulsion%3A%20Simulated"
+  },
+  {
+    "name": "Create Railways Navigator",
+    "description": "Get possible train connections in your world from one station to another using the Create Railways Navigator. An addon for the Create Mod.",
+    "version": "1.21.1-beta-0.9.0-C6",
+    "category": "Create",
+    "icon": "assets/mods/createrailwaysnavigator.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Railways%20Navigator",
+    "modrinth": "https://modrinth.com/mods?q=Create%20Railways%20Navigator"
+  },
+  {
+    "name": "Create Tweaked Controllers",
+    "description": "A Create Addon that adds a way of controlling contraptions using an advanced controller.\nCompatible with Create 6.0.0+\n",
+    "version": "1.21.1-1.2.7",
+    "category": "Create",
+    "icon": "assets/mods/create_tweaked_controllers.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%20Tweaked%20Controllers",
+    "modrinth": "https://modrinth.com/mods?q=Create%20Tweaked%20Controllers"
+  },
+  {
+    "name": "Create: Aeroworks",
+    "description": "A collection of various addons for Create Aeronautics.",
+    "version": "1.5.0",
+    "category": "Create",
+    "icon": "assets/mods/aeroworks.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Aeroworks",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20Aeroworks"
+  },
+  {
+    "name": "Create: Connected",
+    "description": "Quality-of-life blocks that you wish existed in Create.",
+    "version": "1.2.0-mc1.21.1",
+    "category": "Create",
+    "icon": "assets/mods/create_connected.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-connected",
+    "modrinth": "https://modrinth.com/mod/Vg5TIO6d"
+  },
+  {
+    "name": "Create: Copycats+",
+    "description": "All the copycats you've ever wanted, combined into a single mod!",
+    "version": "3.0.8+mc.1.21.1-neoforge",
+    "category": "Create",
+    "icon": "assets/mods/copycats.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/copycats",
+    "modrinth": "https://modrinth.com/mod/UT2M39wf"
+  },
+  {
+    "name": "Create: Dragons Plus",
+    "description": "Library mod for DragonsPlusMinecraft Create-addons.",
+    "version": "1.10.1",
+    "category": "Create",
+    "icon": "assets/mods/create_dragons_plus.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-dragons-plus",
+    "modrinth": "https://modrinth.com/mod/create-dragons-plus"
+  },
+  {
+    "name": "Create: Enchantment Industry",
+    "description": "Enchantment, Experience and Enhancement - with Create",
+    "version": "2.3.1",
+    "category": "Create",
+    "icon": "assets/mods/create_enchantment_industry.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/create-enchantment-industry",
+    "modrinth": "https://modrinth.com/mod/create-enchantment-industry"
+  },
+  {
+    "name": "Create: Interiors",
+    "description": "Create: Interiors is a new take on furniture, adding functional blocks that mesh seamlessly with the aesthetic and principles of the Create mod.\n",
+    "version": "0.6.1",
+    "category": "Create",
+    "icon": "assets/mods/interiors.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Interiors",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20Interiors"
+  },
+  {
+    "name": "Create: Jetpack Curios",
+    "description": "Use backtanks and jetpacks in your back curios/trinket slot.",
+    "version": "1.2.0",
+    "category": "Create",
+    "icon": "assets/mods/create_jetpack_curios.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Jetpack%20Curios",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20Jetpack%20Curios"
+  },
+  {
+    "name": "Create: More Girder",
+    "description": "Adds more girder variants to the Create mod. Based on Create: Diesel Generators andesite girder. Girder strut system adapted from Bits-n-Bobs (MIT License).",
+    "version": "2.1.1",
+    "category": "Create",
+    "icon": "assets/mods/create_more_girder.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20More%20Girder",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20More%20Girder"
+  },
+  {
+    "name": "Create: New Age",
+    "description": "An addon for the Create mod that adds integration with electricity",
+    "version": "1.1.7c+mc1.21.1",
+    "category": "Create",
+    "icon": "assets/mods/create_new_age.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20New%20Age",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20New%20Age"
+  },
+  {
+    "name": "Create: Numismatics",
+    "description": "A visually-pleasing and redstone-integrated Create-styled currency mod\n",
+    "version": "1.1.0+neoforge-mc1.21.1",
+    "category": "Create",
+    "icon": "assets/mods/numismatics.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Numismatics",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20Numismatics"
+  },
+  {
+    "name": "Create: Oxidized",
+    "description": "Adds oxidizing recipes to Create",
+    "version": "0.1.3",
+    "category": "Create",
+    "icon": "assets/mods/create_oxidized.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Oxidized",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20Oxidized"
+  },
+  {
+    "name": "Create: Power Loader",
+    "description": "Mechanical chunk loaders for Create.",
+    "version": "2.0.5-mc1.21.1",
+    "category": "Create",
+    "icon": "assets/mods/create_power_loader.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Power%20Loader",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20Power%20Loader"
+  },
+  {
+    "name": "Create: Radars",
+    "description": "Welcome to Create Radars, a mod offering a variety of tools and blocks for Surveillance, Detection, and Controlling Weapons.",
+    "version": "0.4.9.4-1.21.1",
+    "category": "Create",
+    "icon": "assets/mods/create_radars.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Radars",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20Radars"
+  },
+  {
+    "name": "Create: Steam 'n' Rails 1.21.1",
+    "description": "Unofficial port of Create: Steam 'n' Rails to 1.21.1.\n\nThis mod bring all of the features from Steam 'n' Rails to a newer Minecraft version!\n",
+    "version": "0.2.0+neoforge-mc1.21.1",
+    "category": "Create",
+    "icon": "assets/mods/railways.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Steam%20%27n%27%20Rails%201.21.1",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20Steam%20%27n%27%20Rails%201.21.1"
+  },
+  {
+    "name": "Create: The Air War",
+    "description": "This mod do for your planes helicopters and all air vehicle                  enjoy:]\n",
+    "version": "4.67",
+    "category": "Create",
+    "icon": "assets/mods/create_the_air_wars.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20The%20Air%20War",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20The%20Air%20War"
+  },
+  {
+    "name": "Create: The Factory Must Grow",
+    "description": "Create: The Factory Must Grow brings the age of steel, oil and electricity to the Create mod",
+    "version": "1.2.0",
+    "category": "Create",
+    "icon": "assets/mods/create_the_factory_must_grow.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20The%20Factory%20Must%20Grow",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20The%20Factory%20Must%20Grow"
+  },
+  {
+    "name": "Create: Vibrant Vaults",
+    "description": "Adds more item vaults to Create.",
+    "version": "0.3.2",
+    "category": "Create",
+    "icon": "assets/mods/create_vibrant_vaults.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Create%3A%20Vibrant%20Vaults",
+    "modrinth": "https://modrinth.com/mods?q=Create%3A%20Vibrant%20Vaults"
+  },
+  {
+    "name": "CreativeCore",
+    "description": "A simple but powerful coremod.",
+    "version": "2.13.39",
+    "category": "Library",
+    "icon": "assets/mods/creativecore.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=CreativeCore",
+    "modrinth": "https://modrinth.com/mods?q=CreativeCore"
+  },
+  {
+    "name": "Curios API",
+    "description": "A flexible and expandable accessory/equipment API for users and developers.",
+    "version": "9.5.1+1.21.1",
+    "category": "Library",
+    "icon": "assets/mods/curios_api.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Curios%20API",
+    "modrinth": "https://modrinth.com/mods?q=Curios%20API"
+  },
+  {
+    "name": "Darceno's Minecarts",
+    "description": "Improves minecarts for transportation, making them faster and able to load chunks.",
+    "version": "1.4",
+    "category": "Library",
+    "icon": "assets/mods/mr_darcenos_minecarts.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Darceno%27s%20Minecarts",
+    "modrinth": "https://modrinth.com/mods?q=Darceno%27s%20Minecarts"
+  },
+  {
+    "name": "Design n' Decor",
+    "description": "A mod of Qol decor",
+    "version": "2.2b",
+    "category": "Blocks",
+    "icon": "assets/mods/dndecor.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Design%20n%27%20Decor",
+    "modrinth": "https://modrinth.com/mods?q=Design%20n%27%20Decor"
+  },
+  {
+    "name": "Distant Horizons",
+    "description": "This mod generates and renders simplified terrain beyond the normal view distance at a low performance cost. Allowing you to see much farther without turning your game into a slideshow.",
+    "version": "3.3.3",
+    "category": "Visual",
+    "icon": "assets/mods/distanthorizons.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/distant-horizons",
+    "modrinth": "https://modrinth.com/mod/distanthorizons"
+  },
+  {
+    "name": "DragonLib",
+    "description": "DragonLib is a small and simple Multiloader Minecraft Library Mod based which uses architectury and adds useful tools for all my mods. This mod adds nothing special on its own. New functionality may be added at any time when needed by my mods. If you are developer feel free to use this library in your projects.",
+    "version": "1.21.1-beta-3.0.26",
+    "category": "Library",
+    "icon": "assets/mods/dragonlib.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=DragonLib",
+    "modrinth": "https://modrinth.com/mods?q=DragonLib"
+  },
+  {
+    "name": "EMI",
+    "description": "A featureful and accessible item and recipe viewer\n",
+    "version": "1.1.24+1.21.1+neoforge",
+    "category": "Library",
+    "icon": "assets/mods/emi.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=EMI",
+    "modrinth": "https://modrinth.com/mods?q=EMI"
+  },
+  {
+    "name": "EMI Enchanting",
+    "description": "Plugin for EMI that displays information about enchantments: how to find, what they can enchant, what enchants exclude them.",
+    "version": "0.1.2+1.21+neoforge",
+    "category": "Library",
+    "icon": "assets/mods/emi_enchanting.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=EMI%20Enchanting",
+    "modrinth": "https://modrinth.com/mods?q=EMI%20Enchanting"
+  },
+  {
+    "name": "EMI Loot",
+    "description": "Plugin for EMI that shows chest loot, block drops, mob drops, and gameplay loot like fishing.",
+    "version": "0.7.9+1.21+neoforge",
+    "category": "Library",
+    "icon": "assets/mods/emi_loot.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=EMI%20Loot",
+    "modrinth": "https://modrinth.com/mods?q=EMI%20Loot"
+  },
+  {
+    "name": "EMI Ores",
+    "description": "Easily view ore generation information from inside EMI.",
+    "version": "1.2+1.21.1+neoforge",
+    "category": "Library",
+    "icon": "assets/mods/emi_ores.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=EMI%20Ores",
+    "modrinth": "https://modrinth.com/mods?q=EMI%20Ores"
+  },
+  {
+    "name": "Entity Model Features",
+    "description": "This is an expansion of the ETF mod, it adds support for OptiFine format Custom Entity Model (CEM) resource packs.\nWhile still allowing to you disable this to use a different model mod :)\n",
+    "version": "3.2.4",
+    "category": "Visual",
+    "icon": "assets/mods/entity_model_features.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Entity%20Model%20Features",
+    "modrinth": "https://modrinth.com/mods?q=Entity%20Model%20Features"
+  },
+  {
+    "name": "Entity Texture Features",
+    "description": "Adds support for resource-pack driven features for entity textures including some OptiFine features\nSupports OptiFine:\n - Random & Custom textures\n - Emissive textures\nWith more features such as:\n - Blinking textures\n - Player Skin support\n ",
+    "version": "7.1",
+    "category": "Visual",
+    "icon": "assets/mods/entity_texture_features.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Entity%20Texture%20Features",
+    "modrinth": "https://modrinth.com/mods?q=Entity%20Texture%20Features"
+  },
+  {
+    "name": "Explosion Overhaul",
+    "description": "Enhances Minecraft explosions with debris physics, screen shake, remote detonation, and cinematic effects.\n",
+    "version": "1.1.0",
+    "category": "Library",
+    "icon": "assets/mods/explosionoverhaul.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Explosion%20Overhaul",
+    "modrinth": "https://modrinth.com/mods?q=Explosion%20Overhaul"
+  },
+  {
+    "name": "Exposure",
+    "description": "Camera mod with focus on process and aesthetics.",
+    "version": "1.9.18",
+    "category": "Gameplay",
+    "icon": "assets/mods/exposure.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Exposure",
+    "modrinth": "https://modrinth.com/mods?q=Exposure"
+  },
+  {
+    "name": "Extra Mod Integrations",
+    "description": "EMI addon adding support for as many mods as possible",
+    "version": "1.0.3+1.21.1",
+    "category": "Library",
+    "icon": "assets/mods/extra_mod_integrations.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Extra%20Mod%20Integrations",
+    "modrinth": "https://modrinth.com/mods?q=Extra%20Mod%20Integrations"
+  },
+  {
+    "name": "Farmer's Delight",
+    "description": "A cozy farming and cooking expansion for Minecraft!",
+    "version": "1.3.2",
+    "category": "Gameplay",
+    "icon": "assets/mods/farmersdelight.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/farmers-delight",
+    "modrinth": "https://modrinth.com/mod/farmers-delight"
+  },
+  {
+    "name": "Fast Noise Mod",
+    "description": "This mod makes improvements to noise gen\n",
+    "version": "1.0.11a",
+    "category": "World",
+    "icon": "assets/mods/zfastnoise.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/zfastnoise",
+    "modrinth": "https://modrinth.com/mod/zfastnoise"
+  },
+  {
+    "name": "Fog",
+    "description": "An expansive and dynamic overhaul to Minecraft's fog rendering system.",
+    "version": "1.11.0-1.21.1",
+    "category": "Visual",
+    "icon": "assets/mods/fog.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Fog",
+    "modrinth": "https://modrinth.com/mods?q=Fog"
+  },
+  {
+    "name": "Forgified Fabric API",
+    "description": "Core API module providing key hooks and intercompatibility features.",
+    "version": "1.21.1",
+    "category": "Library",
+    "icon": "assets/mods/fabric_api.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Forgified%20Fabric%20API",
+    "modrinth": "https://modrinth.com/mods?q=Forgified%20Fabric%20API"
+  },
+  {
+    "name": "Fusion",
+    "description": "Fusion allows resource packs to use additional texture and model types such as connected textures!",
+    "version": "1.2.12",
+    "category": "Visual",
+    "icon": "assets/mods/fusion.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Fusion",
+    "modrinth": "https://modrinth.com/mods?q=Fusion"
+  },
+  {
+    "name": "Fzzy Config",
+    "description": "Configuration engine with automatic GUI generation, client-server syncing, powerful validation and error handling, and much more.\n",
+    "version": "0.7.6+1.21+neoforge",
+    "category": "Library",
+    "icon": "assets/mods/fzzy_config.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Fzzy%20Config",
+    "modrinth": "https://modrinth.com/mods?q=Fzzy%20Config"
+  },
+  {
+    "name": "GeckoLib 4",
+    "description": "GeckoLib is an animation engine for Minecraft Mods, with support for complex 3D keyframe-based animations, 30+ easings, concurrent animation support, sound and particle keyframes, event keyframes, and more.\n",
+    "version": "4.8.4",
+    "category": "Library",
+    "icon": "assets/mods/geckolib.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=GeckoLib%204",
+    "modrinth": "https://modrinth.com/mods?q=GeckoLib%204"
+  },
+  {
+    "name": "GlitchCore",
+    "description": "A library mod aimed at abstracting mod loaders and providing various utilities for our mods.",
+    "version": "2.1.0.2",
+    "category": "Library",
+    "icon": "assets/mods/glitchcore.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=GlitchCore",
+    "modrinth": "https://modrinth.com/mods?q=GlitchCore"
+  },
+  {
+    "name": "Iceberg",
+    "description": "A library containing events, helpers, and utilities to make modding easier.",
+    "version": "1.3.3",
+    "category": "Library",
+    "icon": "assets/mods/iceberg.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Iceberg",
+    "modrinth": "https://modrinth.com/mods?q=Iceberg"
+  },
+  {
+    "name": "Immersive Paintings",
+    "description": "Use your own paintings!",
+    "version": "0.7.8",
+    "category": "Gameplay",
+    "icon": "assets/mods/immersive_paintings.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Immersive%20Paintings",
+    "modrinth": "https://modrinth.com/mods?q=Immersive%20Paintings"
+  },
+  {
+    "name": "Inventory Profiles Next",
+    "description": "\"Inventory Profiles Next\"\n",
+    "version": "2.2.5",
+    "category": "Gameplay",
+    "icon": "assets/mods/inventoryprofilesnext.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Inventory%20Profiles%20Next",
+    "modrinth": "https://modrinth.com/mods?q=Inventory%20Profiles%20Next"
+  },
+  {
+    "name": "Iris",
+    "description": "Iris is a modern shaders mod for Minecraft intended to be compatible with existing OptiFine shader packs.\n",
+    "version": "1.8.14-beta.1+mc1.21.1",
+    "category": "Visual",
+    "icon": "assets/mods/iris.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Iris",
+    "modrinth": "https://modrinth.com/mods?q=Iris"
+  },
+  {
+    "name": "Iron's Lib",
+    "description": "Provides common functionality and content for Iron431's mods.\n",
+    "version": "1.21.1-2.5.0",
+    "category": "Library",
+    "icon": "assets/mods/irons_lib.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Iron%27s%20Lib",
+    "modrinth": "https://modrinth.com/mods?q=Iron%27s%20Lib"
+  },
+  {
+    "name": "Iron's Spells 'n Spellbooks",
+    "description": "A magic mod for Minecraft returning to the classic RPG spellcasting fantasy.",
+    "version": "1.21.1-3.16.4",
+    "category": "Gameplay",
+    "icon": "assets/mods/irons_spellbooks.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Iron%27s%20Spells%20%27n%20Spellbooks",
+    "modrinth": "https://modrinth.com/mods?q=Iron%27s%20Spells%20%27n%20Spellbooks"
+  },
+  {
+    "name": "Jade",
+    "description": "Minecraft mod shows what you are looking at. (Hwyla fork)",
+    "version": "1.21.1",
+    "category": "Gameplay",
+    "icon": "assets/mods/jade.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Jade",
+    "modrinth": "https://modrinth.com/mods?q=Jade"
+  },
+  {
+    "name": "Jade Addons",
+    "description": "Jade additional mod supports",
+    "version": "1.21.1",
+    "category": "Library",
+    "icon": "assets/mods/jade_addons.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Jade%20Addons",
+    "modrinth": "https://modrinth.com/mods?q=Jade%20Addons"
+  },
+  {
+    "name": "Just Enough Items",
+    "description": "JEI is an item and recipe viewing mod for Minecraft, built from the ground up for stability and performance.\n",
+    "version": "19.27.0.340",
+    "category": "Gameplay",
+    "icon": "assets/mods/just_enough_items.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Just%20Enough%20Items",
+    "modrinth": "https://modrinth.com/mods?q=Just%20Enough%20Items"
+  },
+  {
+    "name": "Just Enough Resources",
+    "description": "Adds Resources and Mob Drops to JEI\n",
+    "version": "1.6.0.66",
+    "category": "Gameplay",
+    "icon": "assets/mods/just_enough_resources.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Just%20Enough%20Resources",
+    "modrinth": "https://modrinth.com/mods?q=Just%20Enough%20Resources"
+  },
+  {
+    "name": "Just Zoom",
+    "description": "Improvements for the Spyglass and zooming via keybind!",
+    "version": "3.1.0",
+    "category": "Visual",
+    "icon": "assets/mods/justzoom.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Just%20Zoom",
+    "modrinth": "https://modrinth.com/mods?q=Just%20Zoom"
+  },
+  {
+    "name": "Konkrete",
+    "description": "Library for Keksuccino's mods.",
+    "version": "1.9.9",
+    "category": "World",
+    "icon": "assets/mods/konkrete.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Konkrete",
+    "modrinth": "https://modrinth.com/mods?q=Konkrete"
+  },
+  {
+    "name": "LAN World Plug-n-Play",
+    "description": "Provides a better UI than the vanilla Minecraft \\\"Open to LAN\\\" screen, which now also:\n1. Allows for a port customization\n2. Allows a user to disable the online mode, so that unauthenticated players can also join.\n3. UPnP support.\n",
+    "version": "1.9.0",
+    "category": "Gameplay",
+    "icon": "assets/mods/mcwifipnp.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=LAN%20World%20Plug-n-Play",
+    "modrinth": "https://modrinth.com/mods?q=LAN%20World%20Plug-n-Play"
+  },
+  {
+    "name": "Lexiconfig",
+    "description": "This is a config API that aims to provide many integrations alongside other libraries, and to be as easy as possible to use, for both developers and users alike.",
+    "version": "1.4.21-novel",
+    "category": "Library",
+    "icon": "assets/mods/lexiconfig.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Lexiconfig",
+    "modrinth": "https://modrinth.com/mods?q=Lexiconfig"
+  },
+  {
+    "name": "libIPN",
+    "description": "\"Inventory Profiles Next Settings and GUI Library\"\n",
+    "version": "6.6.3",
+    "category": "Library",
+    "icon": "assets/mods/libipn.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=libIPN",
+    "modrinth": "https://modrinth.com/mods?q=libIPN"
+  },
+  {
+    "name": "Moonlight Lib",
+    "description": "A small library with many cool unique features, from dynamic asset generation to dynamic villager schedules, data driven trades and Map Markers, simple multi loader utilities and more",
+    "version": "1.21.1-3.0.22",
+    "category": "Library",
+    "icon": "assets/mods/moonlight.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Moonlight%20Lib",
+    "modrinth": "https://modrinth.com/mods?q=Moonlight%20Lib"
+  },
+  {
+    "name": "MossyLib",
+    "description": "Library with basic utilities for Mossy projects.",
+    "version": "1.5.0+1.21.1+neoforge",
+    "category": "Library",
+    "icon": "assets/mods/mossylib.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=MossyLib",
+    "modrinth": "https://modrinth.com/mods?q=MossyLib"
+  },
+  {
+    "name": "MRU",
+    "description": "A library mod which provides various utilities for Cassian and IMB11's mods.",
+    "version": "1.0.30+1.21.1",
+    "category": "Library",
+    "icon": "assets/mods/mru.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=MRU",
+    "modrinth": "https://modrinth.com/mods?q=MRU"
+  },
+  {
+    "name": "NotEnoughAnimations",
+    "description": "Adding and improving animations in Third-Person.\n",
+    "version": "1.12.8",
+    "category": "Visual",
+    "icon": "assets/mods/notenoughanimations.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=NotEnoughAnimations",
+    "modrinth": "https://modrinth.com/mods?q=NotEnoughAnimations"
+  },
+  {
+    "name": "Create Numismatics Treasury",
+    "description": "Bank transfers, server shops and a global player auction house for Numismatics.\n",
+    "version": "1.0.2",
+    "category": "Create",
+    "icon": "assets/mods/numismatics_treasury.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Numismatics%20Treasury",
+    "modrinth": "https://modrinth.com/mods?q=Numismatics%20Treasury"
+  },
+  {
+    "name": "Open Parties and Claims",
+    "description": "This mod adds the ability to claim and to forceload world chunks, as well as create and manage player parties. It also gives server owners powerful controls over their players' usage of the mod's features.\nThe mod's API allows other mods or plugins to easily interact with the parties and the chunk claims, both on the server and the client side.\nXaero's Minimap mod and World Map mods are recommended in order to fully experience everything that this mod has to offer.",
+    "version": "0.27.5",
+    "category": "Gameplay",
+    "icon": "assets/mods/openpartiesandclaims.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Open%20Parties%20and%20Claims",
+    "modrinth": "https://modrinth.com/mods?q=Open%20Parties%20and%20Claims"
+  },
+  {
+    "name": "oωo",
+    "description": "yes its bad i know thanks\n",
+    "version": "0.12.15.5-beta.1+1.21",
+    "category": "Library",
+    "icon": "assets/mods/owo.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=o%CF%89o",
+    "modrinth": "https://modrinth.com/mods?q=o%CF%89o"
+  },
+  {
+    "name": "PacketFixer",
+    "description": "A simple mod to solve various problems with packets.\n",
+    "version": "3.3.1",
+    "category": "Library",
+    "icon": "assets/mods/packetfixer.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/packet-fixer",
+    "modrinth": "https://modrinth.com/mod/packet-fixer"
+  },
+  {
+    "name": "Particle Core",
+    "description": "Particle optimizations. Particle culling, rendering optimization, and configurable disabling of particles.\n",
+    "version": "0.3.3+1.21+neoforge",
+    "category": "Library",
+    "icon": "assets/mods/particle_core.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Particle%20Core",
+    "modrinth": "https://modrinth.com/mods?q=Particle%20Core"
+  },
+  {
+    "name": "Platform",
+    "description": "Cross-Platform library mod based on Architectury to access both Forge and Fabric APIs",
+    "version": "1.3.3",
+    "category": "Library",
+    "icon": "assets/mods/platform.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Platform",
+    "modrinth": "https://modrinth.com/mods?q=Platform"
+  },
+  {
+    "name": "Player Animator",
+    "description": "A lightweight library to easily animate the player",
+    "version": "2.0.4+1.21.1",
+    "category": "Library",
+    "icon": "assets/mods/player_animator.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Player%20Animator",
+    "modrinth": "https://modrinth.com/mods?q=Player%20Animator"
+  },
+  {
+    "name": "Resourceful Lib",
+    "description": "Team Resourceful Library",
+    "version": "3.0.12",
+    "category": "Library",
+    "icon": "assets/mods/resourceful_lib.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Resourceful%20Lib",
+    "modrinth": "https://modrinth.com/mods?q=Resourceful%20Lib"
+  },
+  {
+    "name": "Ritchie's Projectile Library",
+    "description": "A Minecraft modding library for better projectiles.",
+    "version": "2.1.2",
+    "category": "Library",
+    "icon": "assets/mods/ritchiesprojectilelib.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Ritchie%27s%20Projectile%20Library",
+    "modrinth": "https://modrinth.com/mods?q=Ritchie%27s%20Projectile%20Library"
+  },
+  {
+    "name": "Sable",
+    "description": "Interactive moving block structures with physics.",
+    "version": "2.0.3",
+    "category": "Create",
+    "icon": "assets/mods/sable.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sable",
+    "modrinth": "https://modrinth.com/mods?q=Sable"
+  },
+  {
+    "name": "Sable Physics Tree",
+    "description": "Turns felled tree crowns into Sable physics objects.",
+    "version": "0.1.1",
+    "category": "Create",
+    "icon": "assets/mods/sable_physics_tree.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sable%20Physics%20Tree",
+    "modrinth": "https://modrinth.com/mods?q=Sable%20Physics%20Tree"
+  },
+  {
+    "name": "Scholar",
+    "description": "Book improvements: two-page view, easy formatting, lectern editing, colored books, reading animation, QOL-features and more.",
+    "version": "1.2.3",
+    "category": "Gameplay",
+    "icon": "assets/mods/scholar.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Scholar",
+    "modrinth": "https://modrinth.com/mods?q=Scholar"
+  },
+  {
+    "name": "Searchables",
+    "description": "A library mod to facilitate adding search bars with auto complete and search types.",
+    "version": "1.0.2",
+    "category": "Visual",
+    "icon": "assets/mods/searchables.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Searchables",
+    "modrinth": "https://modrinth.com/mods?q=Searchables"
+  },
+  {
+    "name": "Serene Seasons",
+    "description": "Adds seasons with changing colors, temperature shifting, and more!",
+    "version": "10.1.0.3",
+    "category": "Gameplay",
+    "icon": "assets/mods/serene_seasons.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Serene%20Seasons",
+    "modrinth": "https://modrinth.com/mods?q=Serene%20Seasons"
+  },
+  {
+    "name": "Simple Radio",
+    "description": "Adds a simple radio item for the Simple Voice Chat mod!",
+    "version": "1.21.1-4.5.7.9",
+    "category": "Gameplay",
+    "icon": "assets/mods/simple_radio.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Simple%20Radio",
+    "modrinth": "https://modrinth.com/mods?q=Simple%20Radio"
+  },
+  {
+    "name": "Simple Voice Chat",
+    "description": "A working voice chat in Minecraft!",
+    "version": "1.21.1-2.6.20",
+    "category": "Gameplay",
+    "icon": "assets/mods/voicechat.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Simple%20Voice%20Chat",
+    "modrinth": "https://modrinth.com/mods?q=Simple%20Voice%20Chat"
+  },
+  {
+    "name": "Sit",
+    "description": "Allows you to sit on slabs and stairs.",
+    "version": "1.21.1",
+    "category": "Gameplay",
+    "icon": "assets/mods/sit.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sit",
+    "modrinth": "https://modrinth.com/mods?q=Sit"
+  },
+  {
+    "name": "Sodium",
+    "description": "Sodium is a powerful rendering engine for Minecraft which improves frame rates and reduces lag spikes.\n",
+    "version": "0.8.13+mc1.21.1",
+    "category": "Visual",
+    "icon": "assets/mods/sodium.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/sodium",
+    "modrinth": "https://modrinth.com/mod/sodium"
+  },
+  {
+    "name": "Sodium Extra",
+    "description": "Features that shouldn't be in Sodium.\n",
+    "version": "0.9.5+mc1.21.1",
+    "category": "Visual",
+    "icon": "assets/mods/sodium_extra.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sodium%20Extra",
+    "modrinth": "https://modrinth.com/mods?q=Sodium%20Extra"
+  },
+  {
+    "name": "Sodium+Sable",
+    "description": "Adds Compat To Sable And Sodium",
+    "version": "1.0.0",
+    "category": "Visual",
+    "icon": "assets/mods/sodium_plus_sable.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sodium%2BSable",
+    "modrinth": "https://modrinth.com/mods?q=Sodium%2BSable"
+  },
+  {
+    "name": "Sophisticated Backpacks",
+    "description": "Fancy and functional backpacks.",
+    "version": "3.25.49",
+    "category": "Gameplay",
+    "icon": "assets/mods/sophisticatedbackpacks.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sophisticated%20Backpacks",
+    "modrinth": "https://modrinth.com/mods?q=Sophisticated%20Backpacks"
+  },
+  {
+    "name": "Sophisticated Backpacks Create Integration",
+    "description": "Full Featured Sophisticated Backpacks on Create Contraptions",
+    "version": "0.1.5",
+    "category": "Create",
+    "icon": "assets/mods/sophisticatedbackpackscreateintegration.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sophisticated%20Backpacks%20Create%20Integration",
+    "modrinth": "https://modrinth.com/mods?q=Sophisticated%20Backpacks%20Create%20Integration"
+  },
+  {
+    "name": "Sophisticated Core",
+    "description": "A library / shared functionality mod for Sophisticated Storage and Backpacks",
+    "version": "1.4.42",
+    "category": "Library",
+    "icon": "assets/mods/sophisticated_core.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Sophisticated%20Core",
+    "modrinth": "https://modrinth.com/mods?q=Sophisticated%20Core"
+  },
+  {
+    "name": "Steel armor blocks",
+    "description": "",
+    "version": "1.4.3",
+    "category": "Create",
+    "icon": "assets/mods/steel_armor_blocks.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/steel-armor-blocks",
+    "modrinth": "https://modrinth.com/mod/sab"
+  },
+  {
+    "name": "StreamsReflowing",
+    "description": "Adds flowing streams, rivers and lakes to any terrain.",
+    "version": "2.15.0",
+    "category": "World",
+    "icon": "assets/mods/streamsreflowing.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/streams-reflowing",
+    "modrinth": "https://modrinth.com/mod/streams-reflowing"
+  },
+  {
+    "name": "TerraBlender",
+    "description": "A library mod for adding biomes in a simple and compatible manner with Minecraft's new biome/terrain system.",
+    "version": "1.21.1",
+    "category": "Library",
+    "icon": "assets/mods/terrablender.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=TerraBlender",
+    "modrinth": "https://modrinth.com/mods?q=TerraBlender"
+  },
+  {
+    "name": "Timeless & Classics Guns: Zero",
+    "description": "",
+    "version": "1.1.8-hotfix-r1",
+    "category": "World",
+    "icon": "assets/mods/timeless_classics_guns_zero.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/tacza",
+    "modrinth": "https://modrinth.com/mod/tacza"
+  },
+  {
+    "name": "Trade Cycling",
+    "description": "The trade cycling functionality from Easy Villagers.",
+    "version": "1.21.1-1.0.18",
+    "category": "Gameplay",
+    "icon": "assets/mods/trade_cycling.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Trade%20Cycling",
+    "modrinth": "https://modrinth.com/mods?q=Trade%20Cycling"
+  },
+  {
+    "name": "Traveler's Backpack",
+    "description": "Unique and upgradeable backpacks with customization, Curios API/Accessories integration and more!",
+    "version": "10.1.36",
+    "category": "Gameplay",
+    "icon": "assets/mods/travelersbackpack.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Traveler%27s%20Backpack",
+    "modrinth": "https://modrinth.com/mods?q=Traveler%27s%20Backpack"
+  },
+  {
+    "name": "VanillaBackport",
+    "description": "Backporting Minecraft Features to previous versions!",
+    "version": "1.1.7.6",
+    "category": "Library",
+    "icon": "assets/mods/vanillabackport.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=VanillaBackport",
+    "modrinth": "https://modrinth.com/mods?q=VanillaBackport"
+  },
+  {
+    "name": "Veil",
+    "description": "Veil is a sophisticated collection of tools and utilities designed to facilitate advanced rendering for Minecraft mod developers. Our goal is to enable more modern game-engine level content in Java Minecraft, pushing the boundaries of what is possible in modding.",
+    "version": "4.4.1",
+    "category": "Library",
+    "icon": "assets/mods/veil.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Veil",
+    "modrinth": "https://modrinth.com/mods?q=Veil"
+  },
+  {
+    "name": "Vista",
+    "description": "The tech blocks you never knew you needed",
+    "version": "1.21.1-5.1.0",
+    "category": "Gameplay",
+    "icon": "assets/mods/vista.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Vista",
+    "modrinth": "https://modrinth.com/mods?q=Vista"
+  },
+  {
+    "name": "VoidFog",
+    "description": "\n    ",
+    "version": "1.21.1-2.1.36",
+    "category": "Visual",
+    "icon": "assets/mods/voidfog.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=VoidFog",
+    "modrinth": "https://modrinth.com/mods?q=VoidFog"
+  },
+  {
+    "name": "Whitecap",
+    "description": "Whitecap gives the ocean real, moving swell and sends white surf rolling into every shoreline — bands that\nform far offshore, steepen as the water shallows, break into foam and run up the sand before draining back.\nIt draws its own water surface, in its own render pass, with its own shader, rather than hooking the one\nvanilla already draws — so unlike every other approach to this, it keeps working under Sodium. The sea is\nbaked once per chunk and animated entirely on the GPU, so the waves cost the same at the horizon as at your\nfeet. Configure it from Sodium's video settings.\nInstall it on a server too and the sea becomes physical for everyone: the server floats its boats (and Sable\nships) on the same swell, lets boats ride the tallest storm crest, and sends every player its sea. Either side\nworks without the other.\n",
+    "version": "1.3.0",
+    "category": "Library",
+    "icon": "assets/mods/whitecap.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=Whitecap",
+    "modrinth": "https://modrinth.com/mods?q=Whitecap"
+  },
+  {
+    "name": "WorldEdit",
+    "description": "WorldEdit is an easy-to-use in-game world editor for Minecraft, supporting both single- and multi-player.\n",
+    "version": "7.3.8+6939-7d32b45",
+    "category": "World",
+    "icon": "assets/mods/worldedit.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=WorldEdit",
+    "modrinth": "https://modrinth.com/mods?q=WorldEdit"
+  },
+  {
+    "name": "WunderLib",
+    "description": "A UI, Math and Networking Library",
+    "version": "21.0.10",
+    "category": "Library",
+    "icon": "assets/mods/wunderlib.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=WunderLib",
+    "modrinth": "https://modrinth.com/mods?q=WunderLib"
+  },
+  {
+    "name": "Xaero's Minimap",
+    "description": "The most vanilla-looking minimap for Minecraft.",
+    "version": "26.1.0",
+    "category": "Visual",
+    "icon": "assets/mods/xaeros_minimap.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
+    "modrinth": "https://modrinth.com/mod/xaeros-minimap"
+  },
+  {
+    "name": "Xaero's World Map",
+    "description": "A self-writing fullscreen map which also works as an add-on to Xaero's Minimap.",
+    "version": "1.41.0",
+    "category": "Visual",
+    "icon": "assets/mods/xaeros_world_map.png",
+    "curseforge": "https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map",
+    "modrinth": "https://modrinth.com/mod/xaeros-world-map"
+  },
+  {
+    "name": "XaeroPlus",
+    "description": "Xaero WorldMap / Minimap Extra Features\n",
+    "version": "2.32.0",
+    "category": "Library",
+    "icon": "assets/mods/xaeroplus.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=XaeroPlus",
+    "modrinth": "https://modrinth.com/mods?q=XaeroPlus"
+  },
+  {
+    "name": "YetAnotherConfigLib",
+    "description": "YetAnotherConfigLib (yacl) is just that. A builder-based configuration library for Minecraft.\n",
+    "version": "3.8.2+1.21.1-neoforge",
+    "category": "Library",
+    "icon": "assets/mods/yet_another_config_lib_v3.png",
+    "curseforge": "https://www.curseforge.com/minecraft/search?class=mc-mods&page=1&pageSize=20&search=YetAnotherConfigLib",
+    "modrinth": "https://modrinth.com/mods?q=YetAnotherConfigLib"
+  }
 ]

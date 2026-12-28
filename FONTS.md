@@ -4,7 +4,7 @@
 | Файл | Где используется | Сейчас |
 |---|---|---|
 | minecraft.ttf | заголовки, меню, кнопки (латиница) | Minecraft |
-| heading.ttf | те же места для кириллицы | Pixelify Sans (Google Fonts) |
+| heading.ttf | те же места для кириллицы | Press Start 2P (Google Fonts) |
 | body.ttf | обычный текст | Nunito (Google Fonts) |
 | script.ttf | декоративные надписи | Comfortaa (Google Fonts) |
 
