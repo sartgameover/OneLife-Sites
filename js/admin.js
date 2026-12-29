@@ -32,7 +32,7 @@ function who(){
 }
 async function open_(){
   loggedIn=true; $('login').hidden=true;$('panel').hidden=false;$('pass').value=$('token').value='';
-  $('nd').value=new Date().toLocaleDateString('ru-RU');await list();
+  $('nd').value=new Date().toLocaleDateString('ru-RU');$('photo-date').value=new Date().toLocaleDateString('ru-RU');await list();
   location.hash='#home'; route();
 }
 async function list(){
@@ -89,10 +89,14 @@ on('upload',async()=>{
   if(kind==='path')await put(name,bytes);
   else if(kind==='gallery'){
     const dir=`data/gallery/${name}`;
-    if(all.some(p=>p.startsWith(dir+'/')))throw new Error('Такое название уже есть');
-    await put(`${dir}/image.${ext}`,bytes);
+    // Если альбом уже существует, заменяем его текущее изображение вместо отказа.
+    // Новое расширение не создаёт второй файл-копию.
+    const existing=all.find(p=>p.startsWith(dir+'/')&&/^image\.[^.]+$/i.test(p.slice(dir.length+1)));
+    const imagePath=existing||`${dir}/image.${ext}`;
+    await put(imagePath,bytes);
     await put(`${dir}/title.txt`,utf(name));
-    await put(`${dir}/date.txt`,utf(new Date().toLocaleDateString('ru-RU')));
+    const date=$('photo-date').value.trim()||new Date().toLocaleDateString('ru-RU');
+    await put(`${dir}/date.txt`,utf(date));
   }else{
     const dir=`assets/factions/${name}`;
     if(kind==='banner'){
