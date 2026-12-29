@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="css/extra.css">
   <link rel="stylesheet" href="css/mobile.css">
   <link rel="stylesheet" href="css/admin.css">
+  <link rel="stylesheet" href="css/theme.css">
 </head>
 <body data-page="home">
   <div id="site-header"></div>
@@ -110,8 +111,9 @@
   </div>
   <div id="site-footer"></div>
   <p style="text-align:center;margin:8px;opacity:.5;font-size:13px"><a href="#admin">Вход для редакторов</a></p>
+  <nav id="adm-bar" hidden><button data-go="page">✎ Эта страница</button><button data-go="news">Новости</button><button data-go="photo">Фото</button><button data-go="files">Файлы</button><button data-go="colors">Цвета</button><button id="adm-out">Выйти</button></nav>
   <div id="adm" hidden><div class="adm-box">
-<h1>Редактор OneLife</h1><a href="#" style="color:#9fc2ff">← На сайт</a><div id="adm-msg"></div>
+<h1>Редактор OneLife</h1><a href="#" id="adm-close" style="color:#9fc2ff">✕ Закрыть</a><div id="adm-msg"></div>
 <div id="adm-login">
 <input id="adm-email" type="email" placeholder="Почта" autocomplete="username">
 <input id="adm-pass" type="password" placeholder="Пароль" autocomplete="current-password">
@@ -121,14 +123,14 @@
 <input id="adm-token" type="password" placeholder="github_pat_..."><button id="adm-setup">Сохранить доступ</button></details>
 </div>
 <div id="adm-panel" hidden>
-<section><h2>Добавить новость</h2><input id="adm-nd" placeholder="Дата"><input id="adm-nt" placeholder="Заголовок"><textarea id="adm-nx" style="min-height:120px" placeholder="Текст"></textarea><button id="adm-addNews">Опубликовать</button></section>
-<section><h2>Фото</h2>
+<section data-tab="news"><h2>Добавить новость</h2><input id="adm-nd" placeholder="Дата"><input id="adm-nt" placeholder="Заголовок"><textarea id="adm-nx" style="min-height:120px" placeholder="Текст"></textarea><button id="adm-addNews">Опубликовать</button></section>
+<section data-tab="photo"><h2>Фото</h2>
 <select id="adm-kind"><option value="gallery">Новое фото в альбом</option><option value="faction">Фракция: главная картинка / новая фракция</option><option value="banner">Фракция: баннер</option><option value="path">Заменить или добавить по пути</option></select>
 <input id="adm-name" placeholder="Название (фото или фракции) либо путь, например assets/hero/hero-image.webp">
 <input id="adm-photo" type="file" accept="image/*"><button id="adm-upload">Загрузить</button></section>
-<section><h2>Все файлы сайта</h2><input id="adm-find" placeholder="Поиск: news, rules, title, css..."><select id="adm-files" size="8"></select>
+<section data-tab="files"><h2>Все файлы сайта</h2><input id="adm-find" placeholder="Поиск: news, rules, title, css..."><select id="adm-files" size="8"></select>
 <textarea id="adm-text" spellcheck="false" hidden></textarea><button id="adm-save" hidden>Сохранить текст</button><button id="adm-del" style="background:#a3364a">Удалить выбранный файл</button></section>
-<button id="adm-out">Выйти</button></div>
+<section data-tab="colors"><h2>Цвета сайта</h2><div id="adm-colors"></div><button id="adm-saveColors">Сохранить для всех</button><button id="adm-resetColors">Вернуть стандартные</button></section></div>
 </div></div>
   <script src="js/main.js"></script>
 <script src="js/drawings.js"></script>
