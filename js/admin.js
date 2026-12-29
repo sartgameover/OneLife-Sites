@@ -3,7 +3,7 @@
 const REPO='sartgameover/OneLife-Sites', BRANCH='main';
 const ADMINS=['sartgameover@gmail.com','kadashvilinazar@gmail.com'];
 const $=id=>document.getElementById('adm-'+id), say=t=>$('msg').textContent=t;
-let token='', all=[], current='';
+let token='', all=[], current='', loggedIn=false;
 const b64=u=>{let s='';for(let i=0;i<u.length;i+=32768)s+=String.fromCharCode(...u.subarray(i,i+32768));return btoa(s)};
 const unb64=s=>Uint8Array.from(atob(s.replace(/\s/g,'')),c=>c.charCodeAt(0));
 const utf=s=>new TextEncoder().encode(s), text=u=>new TextDecoder().decode(u);
@@ -30,48 +30,18 @@ function who(){
   if(!$('pass').value)throw new Error('Введите пароль');
   return m;
 }
-const root=document.getElementById('adm'), bar=$('bar');
-const COLORS={'--c-bg':'Фон','--c-card':'Карточки','--c-surface':'Поверхности','--c-btn':'Кнопки','--c-gold':'Кнопки при наведении','--c-amber':'Заголовки','--c-text':'Текст'};
-const preview=document.head.appendChild(document.createElement('style'));
-const themeCss=()=>':root{'+[...$('colors').querySelectorAll('input')].map(i=>`${i.name}:${i.value}!important`).join(';')+'}\n'+
- 'body{background:var(--c-bg)!important}\n.site-header,.site-header.is-scrolled{background:var(--c-bg)!important}\n';
-function colorInputs(){
-  const s=getComputedStyle(document.documentElement);
-  $('colors').replaceChildren(...Object.entries(COLORS).map(([v,n])=>{
-    const l=document.createElement('label'),i=document.createElement('input');
-    i.type='color';i.name=v;i.value=s.getPropertyValue(v).trim().slice(0,7);
-    i.oninput=()=>preview.textContent=themeCss();
-    l.append(n,i);return l;
-  }));
-}
-const PAGES={home:/data\/(news|radmin|rules|socials|vote)\.txt|^index\.html|assets\/(hero|gifs)/,news:/data\/(news|courts)\.txt/,factions:/assets\/factions/,
- rules:/data\/rules\.txt/,contacts:/data\/(contacts|socials)\.txt/,map:/data\/map\.txt|assets\/map/,forum:/data\/forum\.txt/,wiki:/wiki/,gallery:/data\/gallery/,mods:/mods/};
-function go(tab){
-  root.hidden=false;root.classList.add('is-panel');
-  const t=tab==='page'?'files':tab;
-  root.querySelectorAll('section[data-tab]').forEach(s=>s.hidden=s.dataset.tab!==t);
-  if(tab==='colors')colorInputs();
-  if(tab==='page'){
-    const view=location.hash.replace(/^#\/?/,'').split('/')[0]||'home';
-    $('find').value='';show(PAGES[view]);
-  }
-  if(tab==='files')show();
-}
-function close_(){root.hidden=true}
 async function open_(){
-  sessionStorage.setItem('adm',token);
-  $('login').hidden=true;$('panel').hidden=false;$('pass').value=$('token').value='';
-  $('nd').value=new Date().toLocaleDateString('ru-RU');
-  bar.hidden=false;document.body.classList.add('adm-on');close_();location.hash='';
-  await list();
+  loggedIn=true; $('login').hidden=true;$('panel').hidden=false;$('pass').value=$('token').value='';
+  $('nd').value=new Date().toLocaleDateString('ru-RU');await list();
+  location.hash='#home'; route();
 }
 async function list(){
   const t=await api(`git/trees/${BRANCH}?recursive=1`);
   all=t.tree.filter(f=>f.type==='blob').map(f=>f.path);show();
 }
-function show(only){
+function show(){
   const q=$('find').value.toLowerCase();
-  $('files').replaceChildren(...all.filter(p=>(only instanceof RegExp?only.test(p):p.toLowerCase().includes(q))).map(p=>new Option(p,p)));
+  $('files').replaceChildren(...all.filter(p=>p.toLowerCase().includes(q)).map(p=>new Option(p,p)));
 }
 function on(id,fn,ev='click'){
   $(id).addEventListener(ev,async()=>{
@@ -157,13 +127,11 @@ on('del',async()=>{
   $('text').hidden=$('save').hidden=true;await list();return DONE;
 });
 $('find').addEventListener('input',show);
-on('saveColors',async()=>{await put('css/theme.css',utf(themeCss()));return DONE});
-on('resetColors',async()=>{await put('css/theme.css',utf('/* Цвета из редактора */\n'));preview.textContent='';return 'Стандартные цвета вернутся через 1–3 минуты, обновите страницу.'});
-$('out').addEventListener('click',()=>{sessionStorage.removeItem('adm');location.hash='';location.reload()});
-bar.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{say('');go(b.dataset.go)}));
-$('close').addEventListener('click',e=>{e.preventDefault();if(token){close_()}else location.hash=''});
-addEventListener('hashchange',()=>{if(!token)root.hidden=location.hash!=='#admin';else if(location.hash==='#admin')go('files')});
-const saved=sessionStorage.getItem('adm');
-if(saved){token=saved;const h=location.hash;open_().then(()=>location.hash=h).catch(e=>say(e.message))}
-else root.hidden=location.hash!=='#admin';
+$('out').addEventListener('click',()=>{loggedIn=false;token='';location.hash='#home';route()});
+const admin=document.getElementById('adm');
+const toolbar=document.getElementById('admin-toolbar');
+const route=()=>{admin.hidden=location.hash!=='#admin'; if(toolbar) toolbar.hidden=!loggedIn || location.hash==='#admin';};
+if(toolbar) toolbar.querySelector('[data-open-editor]').addEventListener('click',()=>{location.hash='#admin'});
+if(toolbar) toolbar.querySelector('[data-admin-exit]').addEventListener('click',()=>{loggedIn=false;token='';toolbar.hidden=true;location.hash='#home'});
+addEventListener('hashchange',route);route();
 })();
