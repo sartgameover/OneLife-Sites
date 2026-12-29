@@ -65,6 +65,7 @@
     "assets/map/map.json",
     "assets/map/map.png",
     "assets/mods/.gitkeep",
+    "data/admins.json",
     "data/config.json",
     "data/contacts.txt",
     "data/courts.txt",
