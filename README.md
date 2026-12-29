@@ -77,7 +77,7 @@ OneLife/
 | Главная картинка | `assets/hero/hero-image.png` | тёмный фон с градиентом |
 | Иконка сервера | `assets/logo/server-icon.png` | буква «O» |
 | GIF-персонаж | `assets/gifs/character.gif` | ничего не показывается |
-| Баннер фракции | `assets/factions/<папка>/banner.png` (или `.jpg`, `.jpeg`, `.webp`, `.gif`, `.avif`) | берётся первая картинка из папки, а без неё заглушка |
+| Баннер фракции | `assets/factions/<папка>/banner.png` (или `.jpg`, `.jpeg`, `.webp`, `.gif`, `.avif`) | можно положить сколько угодно картинок (`banner.png`, `banner2.png`, `banner3.png` …), они листаются в карточке; без картинок заглушка |
 | Название фракции | `assets/factions/<папка>/title.txt` (одна строка) | показывается имя папки |
 | Статья фракции | `assets/factions/<папка>/wiki.txt` со строкой `factions/<имя-статьи>` | карточка без ссылки |
 | Статья Wiki | `data/wiki/<категория>/<имя>.md` | |

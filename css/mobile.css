@@ -1,0 +1,17 @@
+/* Версия для телефона */
+@media (max-width:760px){
+  html,body{overflow-x:hidden}
+  body{font-size:16px!important}
+  img,video{max-width:100%}
+  .container{padding-left:14px;padding-right:14px}
+  .section{padding:2rem 0}
+  .section__title{font-size:1.45rem;overflow-wrap:anywhere}
+  .cards,.factions-grid,.split,.connect,.mods-toolbar,.footer__grid{grid-template-columns:minmax(0,1fr)!important}
+  .nav{max-height:75vh;overflow-y:auto}
+  .nav a{padding:12px}
+  button,select,input,textarea{min-height:44px;font-size:16px}
+  input[type=checkbox]{min-height:0}
+  table,pre{display:block;overflow-x:auto}
+  .mp.side{max-width:80vw;max-height:60%;overflow:auto}
+  .mp.bl{max-width:65vw;font-size:12px}
+}

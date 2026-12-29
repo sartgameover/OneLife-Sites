@@ -272,10 +272,12 @@
       const { dirs } = dirInfo(paths, 'assets/factions/');
       return Promise.all([...dirs.keys()].filter(visible).sort(nat).map(async (id) => {
         const files = dirs.get(id), dir = 'assets/factions/' + id + '/';
-        const img = findImage(files, 'banner');
+        // все картинки из папки фракции — это её баннеры; banner.* или image.* всегда первый
+        const isMain = (f) => (/^(banner|image)\.[^.]+$/i.test(f) ? 0 : 1);
+        const imgs = flat(files).filter((f) => visible(f) && IMG.test(f)).sort((a, b) => isMain(a) - isMain(b) || nat(a, b));
         let wiki = (await textOf(dir, files, 'wiki.txt')).replace(/\\/g, '/').replace(/^\/+|\/+$/g, '').replace(/\.md$/i, '');
         if (wiki.split('/').length !== 2) wiki = '';
-        return { id, title: (await textOf(dir, files, 'title.txt')) || id, banner: img ? enc(dir + img) : null, wiki: wiki || null };
+        return { id, title: (await textOf(dir, files, 'title.txt')) || id, banners: imgs.map((f) => enc(dir + f)), wiki: wiki || null };
       }));
     },
     async gallery() {
@@ -548,17 +550,53 @@
   if (!grid) return;
 
   function card(f) {
-    const inner = `
-      <div class="faction-card__banner media" data-ph="Нет баннера">
-        ${f.banner ? `<img src="${esc(f.banner)}" alt="Баннер: ${esc(f.title)}" loading="lazy" data-fallback="banner">` : ''}
-        ${f.wiki ? '<span class="faction-card__hint">Читать в Wiki</span>' : ''}
-      </div>
-      <h3 class="faction-card__title">${esc(f.title)}</h3>`;
-    const cls = 'faction-card reveal';
+    const many = f.banners.length > 1;
     const href = f.wiki ? '#wiki/' + f.wiki.split('/').map(encodeURIComponent).join('/') : '';
-    const html = f.wiki ? `<a class="${cls}" href="${href}">${inner}</a>` : `<div class="${cls}">${inner}</div>`;
-    return html;
+    const imgs = f.banners.map((src, i) =>
+      `<img src="${esc(src)}" alt="Баннер ${i + 1}: ${esc(f.title)}"${i ? '' : ' class="is-current"'} loading="lazy" data-fallback="banner">`).join('');
+    const controls = many ? `
+        <button type="button" class="faction-card__arrow faction-card__arrow--prev" data-step="-1" aria-label="Предыдущий баннер">‹</button>
+        <button type="button" class="faction-card__arrow faction-card__arrow--next" data-step="1" aria-label="Следующий баннер">›</button>
+        <div class="faction-card__dots">${f.banners.map((_, i) =>
+          `<button type="button" data-index="${i}" aria-label="Баннер ${i + 1}"${i ? '' : ' aria-current="true"'}></button>`).join('')}</div>` : '';
+    return `<div class="faction-card reveal">
+      <div class="faction-card__gallery">
+        <div class="faction-card__banner media${many ? ' is-gallery' : ''}" data-ph="Нет баннера">${imgs}</div>
+        ${href ? `<a class="faction-card__link" href="${href}" aria-label="${esc(f.title)}: читать в Wiki"></a>` : ''}${controls}
+      </div>
+      <h3 class="faction-card__title">${href ? `<a href="${href}">${esc(f.title)}</a>` : esc(f.title)}</h3>
+    </div>`;
   }
+
+  /* перелистывание баннеров: стрелки, точки, свайп */
+  function show(box, index) {
+    const imgs = box.querySelectorAll('.faction-card__banner img');
+    const i = (index + imgs.length) % imgs.length;
+    imgs.forEach((img, k) => img.classList.toggle('is-current', k === i));
+    box.querySelectorAll('.faction-card__dots button').forEach((d, k) => d.toggleAttribute('aria-current', k === i));
+  }
+  const current = (box) => [...box.querySelectorAll('.faction-card__banner img')].findIndex((img) => img.classList.contains('is-current'));
+
+  grid.addEventListener('click', (e) => {
+    const btn = e.target.closest('.faction-card__gallery button');
+    if (!btn) return;
+    const box = btn.closest('.faction-card__gallery');
+    show(box, btn.dataset.step ? current(box) + Number(btn.dataset.step) : Number(btn.dataset.index));
+  });
+  let start = null;
+  grid.addEventListener('touchstart', (e) => {
+    const box = e.target.closest('.faction-card__gallery');
+    start = box && { box, x: e.touches[0].clientX, y: e.touches[0].clientY };
+  }, { passive: true });
+  grid.addEventListener('touchend', (e) => {
+    if (!start || !start.box.querySelector('.faction-card__dots')) return;
+    const dx = e.changedTouches[0].clientX - start.x, dy = e.changedTouches[0].clientY - start.y;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+      show(start.box, current(start.box) + (dx < 0 ? 1 : -1));
+      e.preventDefault(); // свайп не должен открывать статью
+    }
+    start = null;
+  });
 
   api('/api/factions').then((list) => {
     if (!list.length) {

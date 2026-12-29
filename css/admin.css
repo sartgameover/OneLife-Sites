@@ -1,0 +1,9 @@
+#adm{position:fixed;inset:0;z-index:10000;overflow:auto;background:#1f2140;color:#fff;font:16px/1.5 system-ui,sans-serif}
+#adm[hidden],#adm [hidden]{display:none!important}
+.adm-box{max-width:720px;margin:auto;padding:16px}
+#adm input,#adm select,#adm textarea,#adm button{box-sizing:border-box;width:100%;font:inherit;padding:11px;margin:5px 0;border-radius:8px;border:1px solid #555a8a;background:#2c2f55;color:#fff}
+#adm button{background:#4a63d8;border:0;cursor:pointer}
+#adm textarea{min-height:45vh;font:14px/1.4 monospace}
+#adm section{margin:18px 0;border-top:1px solid #444a78}
+#adm-msg{position:sticky;top:0;background:#111;padding:8px;border-radius:8px}
+#adm-msg:empty{display:none}
